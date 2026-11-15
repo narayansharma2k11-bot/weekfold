@@ -1,0 +1,144 @@
+{
+ "puzzles": [
+  {
+   "title": "The Weekfold Mini \u00b7 Monday",
+   "grid": [
+    "BRAVE",
+    "L#W#L",
+    "AWAKE",
+    "M#R#C",
+    "EVENT"
+   ],
+   "across": {
+    "1": "Courageous",
+    "4": "Not asleep",
+    "5": "A happening, like a concert or a race"
+   },
+   "down": {
+    "1": "Accuse of fault",
+    "2": "Conscious of a fact",
+    "3": "Choose by vote"
+   }
+  },
+  {
+   "title": "The Weekfold Mini \u00b7 Tuesday",
+   "grid": [
+    "ABOUT",
+    "S#L#I",
+    "SHIFT",
+    "E#V#L",
+    "THESE"
+   ],
+   "across": {
+    "1": "Roughly",
+    "4": "Move from one place to another",
+    "5": "Not those, but ..."
+   },
+   "down": {
+    "1": "Valuable thing you own",
+    "2": "Green fruit on a pizza",
+    "3": "Name of a book or film"
+   }
+  },
+  {
+   "title": "The Weekfold Mini \u00b7 Wednesday",
+   "grid": [
+    "LEASE",
+    "A#R#N",
+    "THERE",
+    "E#N#M",
+    "READY"
+   ],
+   "across": {
+    "1": "Rent agreement",
+    "4": "Not here",
+    "5": "Prepared, set"
+   },
+   "down": {
+    "1": "Afterwards",
+    "2": "Stadium or sports ground",
+    "3": "Foe or opponent"
+   }
+  },
+  {
+   "title": "The Weekfold Mini \u00b7 Thursday",
+   "grid": [
+    "COAST",
+    "A#L#A",
+    "TRACK",
+    "C#R#E",
+    "HUMAN"
+   ],
+   "across": {
+    "1": "Shore by the sea",
+    "4": "Path for runners",
+    "5": "Person, not animal"
+   },
+   "down": {
+    "1": "Grab a ball in flight",
+    "2": "Warning siren",
+    "3": "Not available, as a seat"
+   }
+  },
+  {
+   "title": "The Weekfold Mini \u00b7 Friday",
+   "grid": [
+    "CHOIR",
+    "H#C#O",
+    "EVERY",
+    "A#A#A",
+    "PANEL"
+   ],
+   "across": {
+    "1": "Group that sings in church",
+    "4": "All, without exception",
+    "5": "Flat board, like a solar one"
+   },
+   "down": {
+    "1": "Low in price",
+    "2": "Big body of salt water",
+    "3": "Of a king or queen"
+   }
+  },
+  {
+   "title": "The Weekfold Mini \u00b7 Saturday",
+   "grid": [
+    "TIMES",
+    "A#A#O",
+    "BAKER",
+    "L#E#R",
+    "EARLY"
+   ],
+   "across": {
+    "1": "Hours on a clock, plural",
+    "4": "Person who makes bread",
+    "5": "Not late"
+   },
+   "down": {
+    "1": "Furniture you eat at",
+    "2": "One who produces goods",
+    "3": "Apologetic"
+   }
+  },
+  {
+   "title": "The Weekfold Mini \u00b7 Sunday",
+   "grid": [
+    "CLAIM",
+    "R#R#A",
+    "ANGRY",
+    "F#U#O",
+    "THEIR"
+   ],
+   "across": {
+    "1": "Say something is true",
+    "4": "Furious",
+    "5": "Belonging to them"
+   },
+   "down": {
+    "1": "Skill or boat",
+    "2": "Debate a point",
+    "3": "Head of a city"
+   }
+  }
+ ]
+}
