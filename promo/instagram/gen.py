@@ -89,7 +89,7 @@ A.append(ad(9, 'cream', '', 'No spin. <em>Just the facts.</em>', 'Plain-English 
 A.append(ad(10, 'navy', '', 'Get Weekfold <em>every Sunday.</em>', 'Free forever. Link in bio.', phone('landing', right=70, w=300, h=420).replace('bottom:86px','bottom:170px') + note('join free', right=130, bottom=600) + big('mega')))
 
 N = [  # THE WEEKLY TASK EDITS THIS LIST: (day index 0-6, story index within day, theme cream/navy/gold, koala pose or None). Pick the 5 biggest stories; no koala on deaths/violence.
- (3, 0, 'navy', 'shock'), (1, 0, 'cream', 'globe'), (4, 0, 'gold', 'worry'), (4, 1, 'cream', 'magnify'), (5, 0, 'navy', 'cheer')]
+ (3, 0, 'navy', 'globe'), (2, 1, 'cream', 'cheer'), (4, 0, 'gold', 'thumb'), (3, 2, 'navy', 'magnify'), (6, 0, 'cream', 'worry')]
 NCSS = '''.np{display:flex;flex-direction:column;padding:60px 70px 0}.np .top{margin-bottom:0}.np .r{font:700 26px Roboto;letter-spacing:.14em;text-transform:uppercase;margin-left:auto}
 .np .meta{margin-top:46px;display:flex;align-items:center;gap:16px}.np .meta span{font:500 28px Roboto;opacity:.75}
 .np h2{font:900 92px/1.02 'Playfair Display',serif;letter-spacing:-.03em;margin-top:22px}.np p.d{font:400 38px/1.35 Roboto;margin-top:24px;opacity:.92;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -101,7 +101,7 @@ def news(i, spec, H=1350):
     pill_bg, pill_fg = (acc, '#fff') if th != 'navy' else ('#f2c94c', '#10224a')
     hl = s['headline']; fs = 92 if len(hl) < 60 else 80
     if not has_photo(s['image']['wiki']):   # no local photo yet: design without one, big koala instead
-        pic = ''; kl = f'<img class="kl" src="{K}/{ko or "read"}.png" style="right:-20px;bottom:{110 if H<1500 else 150}px;height:{540 if H<1500 else 760}px;z-index:3">' + f'<div style="position:absolute;left:70px;bottom:{150 if H<1500 else 190}px;width:{410 if H<1500 else 320}px;font:700 30px/1.3 Roboto;opacity:.85;display:-webkit-box;-webkit-line-clamp:{8 if H<1500 else 12};-webkit-box-orient:vertical;overflow:hidden;border-left:8px solid {acc};padding-left:24px">{html.escape(s["why"])}</div>'
+        pic = ''; kl = f'<img class="kl" src="{K}/{ko or "read"}.png" style="right:-20px;bottom:{135 if H<1500 else 150}px;height:{440 if H<1500 else 760}px;z-index:3">' + f'<div style="position:absolute;left:70px;bottom:{150 if H<1500 else 190}px;width:{410 if H<1500 else 320}px;font:700 30px/1.3 Roboto;opacity:.85;display:-webkit-box;-webkit-line-clamp:{8 if H<1500 else 12};-webkit-box-orient:vertical;overflow:hidden;border-left:8px solid {acc};padding-left:24px">{html.escape(s["why"])}</div>'
     elif ko: pic = '<div class="pic" style="right:70px;%s;width:%dpx;height:%dpx;transform:rotate(2.5deg)"><img src="%s"></div>' % ('bottom:185px' if H < 1500 else 'top:30px', 470 if H < 1500 else 470, 300 if H < 1500 else 700, photo(s['image']['wiki'])); kl = f'<img class="kl" src="{K}/{ko}.png" style="left:-50px;bottom:-30px;height:{540 if H<1500 else 820}px;z-index:3">'
     else: pic = '<div class="pic" style="left:70px;right:82px;top:0;bottom:130px"><img src="%s"></div>' % photo(s['image']['wiki']); kl = ''
     return f'''<div class="post np" id="n{i:02d}{'s' if H>1400 else ''}" style="height:{H}px;background:{bg};color:{fg}"><div class="top">{LOGO}<span>Weekfold</span><span class="r" style="color:{acc}">The week · {i}/5</span></div>

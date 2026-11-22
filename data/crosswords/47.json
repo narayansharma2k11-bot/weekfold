@@ -1,0 +1,144 @@
+{
+ "puzzles": [
+  {
+   "title": "The Weekfold Mini · Monday",
+   "grid": [
+    "PILOT",
+    "L#I#H",
+    "ANGLE",
+    "N#H#M",
+    "TITLE"
+   ],
+   "across": {
+    "1": "Person who flies a plane",
+    "4": "Where two lines meet",
+    "5": "Name of a book"
+   },
+   "down": {
+    "1": "Living thing that grows in soil",
+    "2": "Opposite of heavy, or of dark",
+    "3": "Main topic"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Tuesday",
+   "grid": [
+    "GREEN",
+    "L#L#O",
+    "ORDER",
+    "B#E#T",
+    "EARTH"
+   ],
+   "across": {
+    "1": "Colour of leaves",
+    "4": "Instruction, or tidy arrangement",
+    "5": "Our planet"
+   },
+   "down": {
+    "1": "Round model of the Earth",
+    "2": "Older person",
+    "3": "Compass direction opposite south"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Wednesday",
+   "grid": [
+    "SLIDE",
+    "U#D#N",
+    "GREAT",
+    "A#A#R",
+    "RALLY"
+   ],
+   "across": {
+    "1": "Glide smoothly",
+    "4": "Very good",
+    "5": "Long exchange in tennis"
+   },
+   "down": {
+    "1": "Sweet white crystals",
+    "2": "Perfect",
+    "3": "Way in"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Thursday",
+   "grid": [
+    "SENSE",
+    "H#O#V",
+    "OLIVE",
+    "R#S#N",
+    "TREAT"
+   ],
+   "across": {
+    "1": "Sight or smell, for example",
+    "4": "Green or black fruit used for oil",
+    "5": "Special pleasure or gift"
+   },
+   "down": {
+    "1": "Not long",
+    "2": "Loud unpleasant sound",
+    "3": "A happening"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Friday",
+   "grid": [
+    "TOUCH",
+    "U#N#O",
+    "LATER",
+    "I#I#S",
+    "PULSE"
+   ],
+   "across": {
+    "1": "Feel with the fingers",
+    "4": "After a while",
+    "5": "Heartbeat you can feel"
+   },
+   "down": {
+    "1": "Spring bulb flower",
+    "2": "Up to the time that",
+    "3": "Animal you can ride"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Saturday",
+   "grid": [
+    "STEAM",
+    "T#N#O",
+    "OFTEN",
+    "N#E#E",
+    "EARLY"
+   ],
+   "across": {
+    "1": "Hot water vapour",
+    "4": "Many times",
+    "5": "Before the usual time"
+   },
+   "down": {
+    "1": "Small piece of rock",
+    "2": "Go in",
+    "3": "Cash and coins"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Sunday",
+   "grid": [
+    "PROOF",
+    "O#C#A",
+    "WHEEL",
+    "E#A#S",
+    "RANGE"
+   ],
+   "across": {
+    "1": "Evidence",
+    "4": "Round part of a car",
+    "5": "Row of mountains"
+   },
+   "down": {
+    "1": "Strength, or electricity",
+    "2": "Vast body of salt water",
+    "3": "Not true"
+   }
+  }
+ ]
+}
