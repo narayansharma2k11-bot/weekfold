@@ -1,0 +1,144 @@
+{
+ "puzzles": [
+  {
+   "title": "The Weekfold Mini · Monday",
+   "grid": [
+    "SHORE",
+    "T#T#A",
+    "OUTER",
+    "R#E#T",
+    "MARCH"
+   ],
+   "across": {
+    "1": "Land by the sea",
+    "4": "Farther out",
+    "5": "Walk in step"
+   },
+   "down": {
+    "1": "Thunder and lightning event",
+    "2": "Playful river swimmer",
+    "3": "Our planet"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Tuesday",
+   "grid": [
+    "CRISP",
+    "L#D#L",
+    "OPERA",
+    "U#A#Z",
+    "DELTA"
+   ],
+   "across": {
+    "1": "Fresh and firm",
+    "4": "Sung drama",
+    "5": "River mouth shape"
+   },
+   "down": {
+    "1": "Fluffy sky shape",
+    "2": "Perfect",
+    "3": "Public square"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Wednesday",
+   "grid": [
+    "BASIC",
+    "R#H#H",
+    "ASIDE",
+    "I#R#S",
+    "NOTES"
+   ],
+   "across": {
+    "1": "Fundamental",
+    "4": "To one side",
+    "5": "Written reminders"
+   },
+   "down": {
+    "1": "Organ for thinking",
+    "2": "Top with buttons",
+    "3": "Game of kings and pawns"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Thursday",
+   "grid": [
+    "YEARS",
+    "I#N#T",
+    "EAGLE",
+    "L#L#A",
+    "DREAM"
+   ],
+   "across": {
+    "1": "Twelve months, times many",
+    "4": "Bird of prey",
+    "5": "Vision during sleep"
+   },
+   "down": {
+    "1": "Give way",
+    "2": "Where two lines meet",
+    "3": "Hot water vapour"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Friday",
+   "grid": [
+    "ABOUT",
+    "L#N#A",
+    "ALIEN",
+    "R#O#G",
+    "MANGO"
+   ],
+   "across": {
+    "1": "Approximately",
+    "4": "Visitor from space",
+    "5": "Tropical fruit"
+   },
+   "down": {
+    "1": "Wake-up device",
+    "2": "Layered vegetable that makes you cry",
+    "3": "Argentine dance"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Saturday",
+   "grid": [
+    "VISIT",
+    "I#M#R",
+    "RAISE",
+    "U#L#N",
+    "SPEND"
+   ],
+   "across": {
+    "1": "Call on someone",
+    "4": "Lift up",
+    "5": "Use money"
+   },
+   "down": {
+    "1": "Cause of flu",
+    "2": "Happy facial expression",
+    "3": "Current fashion"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Sunday",
+   "grid": [
+    "WASTE",
+    "A#P#N",
+    "GHOST",
+    "O#O#R",
+    "NANNY"
+   ],
+   "across": {
+    "1": "Rubbish",
+    "4": "Spooky spirit",
+    "5": "Child's carer"
+   },
+   "down": {
+    "1": "Four-wheeled cart",
+    "2": "Soup utensil",
+    "3": "Way in"
+   }
+  }
+ ]
+}

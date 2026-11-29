@@ -1,4 +1,4 @@
-**Edition 47 · 16 – 22 November 2026**
+**Edition 48 · 23 – 29 November 2026**
 
 This week's world news, one page for every day. Read it in one sitting and you're up to date.
 
@@ -6,75 +6,75 @@ This week's world news, one page for every day. Read it in one sitting and you'r
 
 ---
 
-## Monday 16 November
+## Monday 23 November
 
-### [Saudi Arabia replaces Yemen coalition commander as Houthis near Aden](https://weekfold.in/2026/47/saudi-arabia-replaces-yemen-coalition-commander-as-houthis-near-aden/)
+### [Nvidia surges 31% as Huang returns; Nasdaq jumps 6.5% in best day since April 2025](https://weekfold.in/2026/48/nvidia-surges-31-as-huang-returns-nasdaq-jumps-6-5-in-best-day-since/)
 
-King Salman's decree came a day after Yemen's government said its forces were pulling back to defend the southern port city.
-
-Also that day:
-- [WHO warns drug-resistant infections could kill 39 million over 25 years](https://weekfold.in/2026/47/who-warns-drug-resistant-infections-could-kill-39-million-over-25/)
-
-## Tuesday 17 November
-
-### [Ukraine hits Kerch Bridge two days running in Russia's biggest drone attack](https://weekfold.in/2026/47/ukraine-hits-kerch-bridge-two-days-running-in-russias-biggest-drone/)
-
-Russia said it downed 1,441 drones in one day, a record, as Kyiv's strike left part of the Crimea bridge's roadway collapsed.
+Wall Street reversed a week-long AI-stock rout after Nvidia said co-founder Jensen Huang would resume as chief executive.
 
 Also that day:
-- [Mongolia's president Khürelsükh says he will resign over $25 million bribery claim](https://weekfold.in/2026/47/mongolias-president-khurelsukh-says-he-will-resign-over-25-million/)
-- [Quad leaders sign critical-minerals deals in Manila as Trump vows to catch China](https://weekfold.in/2026/47/quad-leaders-sign-critical-minerals-deals-in-manila-as-trump-vows-to/)
+- [Russian corvette Merkury capsizes in Benghazi after suspected drone attack](https://weekfold.in/2026/48/russian-corvette-merkury-capsizes-in-benghazi-after-suspected-drone/)
+- [Duran Duran guitarist Andy Taylor dies aged 65 after prostate cancer](https://weekfold.in/2026/48/duran-duran-guitarist-andy-taylor-dies-aged-65-after-prostate-cancer/)
 
-## Wednesday 18 November
+## Tuesday 24 November
 
-### [Iran fires on US base in Kuwait and hits Bahrain after US strikes Qeshm Island](https://weekfold.in/2026/47/iran-fires-on-us-base-in-kuwait-and-hits-bahrain-after-us-strikes/)
+### [Russia warns Estonia's border closure is "on the verge of open war"](https://weekfold.in/2026/48/russia-warns-estonias-border-closure-is-on-the-verge-of-open-war/)
 
-It was Bahrain's fourth Iranian attack in six days, ending a weeks-long lull in Gulf fighting.
-
-Also that day:
-- [Peltola ousts Sullivan in Alaska, giving Democrats a 56-44 Senate majority](https://weekfold.in/2026/47/peltola-ousts-sullivan-in-alaska-giving-democrats-a-56-44-senate/)
-- [NSA's classified network stays down for a second day amid wave of US outages](https://weekfold.in/2026/47/nsas-classified-network-stays-down-for-a-second-day-amid-wave-of-us/)
-
-## Thursday 19 November
-
-### [Trump, Xi and Putin sign four-point declaration at first-ever trilateral summit in Shenzhen](https://weekfold.in/2026/47/trump-xi-and-putin-sign-four-point-declaration-at-first-ever/)
-
-The brief meeting on the sidelines of APEC produced a pledge on the UN, fuel supply, immunity for officials and nuclear war, and no mention of Ukraine.
+Moscow summoned Estonia's envoy over the shutdown of all road crossings, while NATO chief Mark Rutte said the alliance is watching.
 
 Also that day:
-- [EU agrees to delay methane rules for oil, gas and coal importers by two years](https://weekfold.in/2026/47/eu-agrees-to-delay-methane-rules-for-oil-gas-and-coal-importers-by/)
-- [Voyager 1 phones home from one light-day away, 16 billion miles from Earth](https://weekfold.in/2026/47/voyager-1-phones-home-from-one-light-day-away-16-billion-miles-from/)
+- [Mbappé double and Vinícius goal power Real Madrid past PSV 5-1](https://weekfold.in/2026/48/mbappe-double-and-vinicius-goal-power-real-madrid-past-psv-5-1/)
 
-## Friday 20 November
+## Wednesday 25 November
 
-### [Burnham signs UK-EU reset deals in Brussels on food, carbon markets and youth mobility](https://weekfold.in/2026/47/burnham-signs-uk-eu-reset-deals-in-brussels-on-food-carbon-markets/)
+### [Israeli judges urge prosecutors to drop Netanyahu bribery charge in Case 4000](https://weekfold.in/2026/48/israeli-judges-urge-prosecutors-to-drop-netanyahu-bribery-charge-in/)
 
-The prime minister agreed three packages with EU leaders, but implementation is held up over tuition fees for EU students.
-
-Also that day:
-- [Jury convicts Jonathan Rinderknecht of starting the Palisades Fire in Los Angeles](https://weekfold.in/2026/47/jury-convicts-jonathan-rinderknecht-of-starting-the-palisades-fire-in/)
-
-## Saturday 21 November
-
-### [Mexico captures FBI top-10 fugitive "El Chapo Isidro" amid cartel violence in Sinaloa](https://weekfold.in/2026/47/mexico-captures-fbi-top-10-fugitive-el-chapo-isidro-amid-cartel/)
-
-Fausto Isidro Meza Flores, who leads the Beltrán Leyva Organization, was arrested in Guasave; cartel members burned vehicles to block roads.
+A three-judge panel said it doubts convictions in two of the three cases, with the attorney general in the courtroom.
 
 Also that day:
-- [Ireland edge Springboks 20-17 in Dublin as Baloucoune scores two tries](https://weekfold.in/2026/47/ireland-edge-springboks-20-17-in-dublin-as-baloucoune-scores-two-tries/)
-- [Verstappen wins Las Vegas Grand Prix as Ferrari team-mates collide late](https://weekfold.in/2026/47/verstappen-wins-las-vegas-grand-prix-as-ferrari-team-mates-collide/)
+- [US jury convicts Huawei on 10 counts of fraud, sanctions violations and trade-secret theft](https://weekfold.in/2026/48/us-jury-convicts-huawei-on-10-counts-of-fraud-sanctions-violations/)
+- [China launches Shenzhou-24 carrying Pakistan's Zeeshan Ali, its first foreign astronaut](https://weekfold.in/2026/48/china-launches-shenzhou-24-carrying-pakistans-zeeshan-ali-its-first/)
 
-## Sunday 22 November
+## Thursday 26 November
 
-### [COP31 ends in Antalya with no deal after EU rejects text that omits fossil fuels](https://weekfold.in/2026/47/cop31-ends-in-antalya-with-no-deal-after-eu-rejects-text-that-omits/)
+### [Congo Ebola outbreak passes 12,000 confirmed cases as fighting hits responders](https://weekfold.in/2026/48/congo-ebola-outbreak-passes-12-000-confirmed-cases-as-fighting-hits/)
 
-The talks ran almost two days past their Friday finish, making them the longest UN climate conference ever.
+The Bundibugyo-strain outbreak declared in May is the fastest-growing in Ebola history, and no vaccine is approved for it.
 
 Also that day:
-- [Hunger Games prequel heads for $120 million-plus opening, Lionsgate's biggest in a decade](https://weekfold.in/2026/47/hunger-games-prequel-heads-for-120-million-plus-opening-lionsgates/)
+- [Judge AliKhan blocks FCC early licence review of ABC's eight stations](https://weekfold.in/2026/48/judge-alikhan-blocks-fcc-early-licence-review-of-abcs-eight-stations/)
+
+## Friday 27 November
+
+### [Italy says Iranian-made drone killed two Italians in Kuwait; Iran denies it](https://weekfold.in/2026/48/italy-says-iranian-made-drone-killed-two-italians-in-kuwait-iran/)
+
+Rome and Kuwait point at Tehran over the first European civilian deaths of the Iran war.
+
+Also that day:
+- [Hackers breach US Air Force Cloud One platform, Reuters reports](https://weekfold.in/2026/48/hackers-breach-us-air-force-cloud-one-platform-reuters-reports/)
+- [Kenya's Paul Mackenzie convicted of manslaughter over 123 Shakahola cult deaths](https://weekfold.in/2026/48/kenyas-paul-mackenzie-convicted-of-manslaughter-over-123-shakahola/)
+
+## Saturday 28 November
+
+### [Victoria election: Coalition ousts Labor after 12 years; Premier Carroll loses seat](https://weekfold.in/2026/48/victoria-election-coalition-ousts-labor-after-12-years-premier/)
+
+Jess Wilson's Liberal-National Coalition won a landslide in Australia's second-largest state as Labor collapsed.
+
+Also that day:
+- [United Fidelity Bank seized; $5.9 billion Indiana lender is largest US failure since 2024](https://weekfold.in/2026/48/united-fidelity-bank-seized-5-9-billion-indiana-lender-is-largest-us/)
+- [Record rain floods northern Peru and Ecuador as powerful El Niño builds](https://weekfold.in/2026/48/record-rain-floods-northern-peru-and-ecuador-as-powerful-el-nino/)
+
+## Sunday 29 November
+
+### [Netanyahu offers Eisenkot first turn as prime minister; two-hour talks "businesslike"](https://weekfold.in/2026/48/netanyahu-offers-eisenkot-first-turn-as-prime-minister-two-hour-talks/)
+
+The caretaker prime minister proposed a rotation with his rival going first, but analysts are sceptical and Eisenkot's deadline is days away.
+
+Also that day:
+- [Beach Boys co-founder Mike Love dies aged 85](https://weekfold.in/2026/48/beach-boys-co-founder-mike-love-dies-aged-85/)
 
 ---
 
 Every story on Weekfold names its sources. Past weeks: [Previous news](https://weekfold.in/home.html#previous).
 
-Next edition: Sunday 29 November. Made by Narayan Sharma.
+Next edition: Sunday 6 December. Made by Narayan Sharma.
