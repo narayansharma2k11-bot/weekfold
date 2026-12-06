@@ -1,0 +1,144 @@
+{
+ "puzzles": [
+  {
+   "title": "The Weekfold Mini · Monday",
+   "grid": [
+    "SPORT",
+    "H#U#R",
+    "INTRO",
+    "P#D#U",
+    "SCOUT"
+   ],
+   "across": {
+    "1": "Football, for one",
+    "4": "Opening section",
+    "5": "Sent ahead to look"
+   },
+   "down": {
+    "1": "Vessels",
+    "2": "Surpass",
+    "3": "Freshwater fish"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Tuesday",
+   "grid": [
+    "SHEET",
+    "T#D#A",
+    "ANGEL",
+    "I#E#L",
+    "NASTY"
+   ],
+   "across": {
+    "1": "Bed cover",
+    "4": "Heavenly being",
+    "5": "Unpleasant"
+   },
+   "down": {
+    "1": "Mark",
+    "2": "Borders",
+    "3": "Count"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Wednesday",
+   "grid": [
+    "TRUST",
+    "O#L#O",
+    "OCCUR",
+    "T#E#C",
+    "HARSH"
+   ],
+   "across": {
+    "1": "Firm belief in someone",
+    "4": "Happen",
+    "5": "Severe"
+   },
+   "down": {
+    "1": "Chewing aid",
+    "2": "Sore",
+    "3": "Flaming light"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Thursday",
+   "grid": [
+    "GUARD",
+    "R#P#R",
+    "IRATE",
+    "L#R#S",
+    "LOTUS"
+   ],
+   "across": {
+    "1": "Protector",
+    "4": "Furious",
+    "5": "Water lily"
+   },
+   "down": {
+    "1": "Barbecue",
+    "2": "Separated",
+    "3": "Gown"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Friday",
+   "grid": [
+    "BLOOM",
+    "A#X#I",
+    "SWING",
+    "I#D#H",
+    "SCENT"
+   ],
+   "across": {
+    "1": "Flower opening",
+    "4": "Playground seat",
+    "5": "Smell"
+   },
+   "down": {
+    "1": "Foundation",
+    "2": "Rust compound",
+    "3": "Strength"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Saturday",
+   "grid": [
+    "FLOOD",
+    "L#R#I",
+    "ANGER",
+    "S#A#T",
+    "HONEY"
+   ],
+   "across": {
+    "1": "Overflow",
+    "4": "Rage",
+    "5": "Made by bees"
+   },
+   "down": {
+    "1": "Quick burst of light",
+    "2": "Heart or liver",
+    "3": "Not clean"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Sunday",
+   "grid": [
+    "RIVER",
+    "I#E#E",
+    "STRIP",
+    "E#S#L",
+    "NEEDY"
+   ],
+   "across": {
+    "1": "Flowing waterway",
+    "4": "Long narrow piece",
+    "5": "Poor"
+   },
+   "down": {
+    "1": "Got up",
+    "2": "Poem section",
+    "3": "Answer"
+   }
+  }
+ ]
+}

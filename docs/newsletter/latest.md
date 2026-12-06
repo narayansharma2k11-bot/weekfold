@@ -1,4 +1,4 @@
-**Edition 48 · 23 – 29 November 2026**
+**Edition 49 · 30 November – 6 December 2026**
 
 This week's world news, one page for every day. Read it in one sitting and you're up to date.
 
@@ -6,75 +6,75 @@ This week's world news, one page for every day. Read it in one sitting and you'r
 
 ---
 
-## Monday 23 November
+## Monday 30 November
 
-### [Nvidia surges 31% as Huang returns; Nasdaq jumps 6.5% in best day since April 2025](https://weekfold.in/2026/48/nvidia-surges-31-as-huang-returns-nasdaq-jumps-6-5-in-best-day-since/)
+### [Spain's right wins election: PP and Vox top 176-seat majority as Sánchez concedes](https://weekfold.in/2026/49/spains-right-wins-election-pp-and-vox-top-176-seat-majority-as/)
 
-Wall Street reversed a week-long AI-stock rout after Nvidia said co-founder Jensen Huang would resume as chief executive.
-
-Also that day:
-- [Russian corvette Merkury capsizes in Benghazi after suspected drone attack](https://weekfold.in/2026/48/russian-corvette-merkury-capsizes-in-benghazi-after-suspected-drone/)
-- [Duran Duran guitarist Andy Taylor dies aged 65 after prostate cancer](https://weekfold.in/2026/48/duran-duran-guitarist-andy-taylor-dies-aged-65-after-prostate-cancer/)
-
-## Tuesday 24 November
-
-### [Russia warns Estonia's border closure is "on the verge of open war"](https://weekfold.in/2026/48/russia-warns-estonias-border-closure-is-on-the-verge-of-open-war/)
-
-Moscow summoned Estonia's envoy over the shutdown of all road crossings, while NATO chief Mark Rutte said the alliance is watching.
+Spain's Socialist prime minister Pedro Sánchez lost power after conservatives and the far-right Vox together passed the majority line.
 
 Also that day:
-- [Mbappé double and Vinícius goal power Real Madrid past PSV 5-1](https://weekfold.in/2026/48/mbappe-double-and-vinicius-goal-power-real-madrid-past-psv-5-1/)
+- [Duterte pleads not guilty at ICC as drug-war crimes against humanity trial opens](https://weekfold.in/2026/49/duterte-pleads-not-guilty-at-icc-as-drug-war-crimes-against-humanity/)
 
-## Wednesday 25 November
+## Tuesday 1 December
 
-### [Israeli judges urge prosecutors to drop Netanyahu bribery charge in Case 4000](https://weekfold.in/2026/48/israeli-judges-urge-prosecutors-to-drop-netanyahu-bribery-charge-in/)
+### [Warren Buffett dies at 96; Greg Abel and son Howard already lead Berkshire](https://weekfold.in/2026/49/warren-buffett-dies-at-96-greg-abel-and-son-howard-already-lead/)
 
-A three-judge panel said it doubts convictions in two of the three cases, with the attorney general in the courtroom.
-
-Also that day:
-- [US jury convicts Huawei on 10 counts of fraud, sanctions violations and trade-secret theft](https://weekfold.in/2026/48/us-jury-convicts-huawei-on-10-counts-of-fraud-sanctions-violations/)
-- [China launches Shenzhou-24 carrying Pakistan's Zeeshan Ali, its first foreign astronaut](https://weekfold.in/2026/48/china-launches-shenzhou-24-carrying-pakistans-zeeshan-ali-its-first/)
-
-## Thursday 26 November
-
-### [Congo Ebola outbreak passes 12,000 confirmed cases as fighting hits responders](https://weekfold.in/2026/48/congo-ebola-outbreak-passes-12-000-confirmed-cases-as-fighting-hits/)
-
-The Bundibugyo-strain outbreak declared in May is the fastest-growing in Ebola history, and no vaccine is approved for it.
+Berkshire Hathaway announced that its chairman emeritus died peacefully on Tuesday 1 December.
 
 Also that day:
-- [Judge AliKhan blocks FCC early licence review of ABC's eight stations](https://weekfold.in/2026/48/judge-alikhan-blocks-fcc-early-licence-review-of-abcs-eight-stations/)
+- [Sir Michael Caine dies aged 93, family says he died peacefully at home](https://weekfold.in/2026/49/sir-michael-caine-dies-aged-93-family-says-he-died-peacefully-at-home/)
+- [Pentagon confirms China tested a satellite-attacking weapon in orbit in late October](https://weekfold.in/2026/49/pentagon-confirms-china-tested-a-satellite-attacking-weapon-in-orbit/)
 
-## Friday 27 November
+## Wednesday 2 December
 
-### [Italy says Iranian-made drone killed two Italians in Kuwait; Iran denies it](https://weekfold.in/2026/48/italy-says-iranian-made-drone-killed-two-italians-in-kuwait-iran/)
+### [Russian missile hits Kharkiv bus station, killing six; 24 dead across Ukraine](https://weekfold.in/2026/49/russian-missile-hits-kharkiv-bus-station-killing-six-24-dead-across/)
 
-Rome and Kuwait point at Tehran over the first European civilian deaths of the Iran war.
-
-Also that day:
-- [Hackers breach US Air Force Cloud One platform, Reuters reports](https://weekfold.in/2026/48/hackers-breach-us-air-force-cloud-one-platform-reuters-reports/)
-- [Kenya's Paul Mackenzie convicted of manslaughter over 123 Shakahola cult deaths](https://weekfold.in/2026/48/kenyas-paul-mackenzie-convicted-of-manslaughter-over-123-shakahola/)
-
-## Saturday 28 November
-
-### [Victoria election: Coalition ousts Labor after 12 years; Premier Carroll loses seat](https://weekfold.in/2026/48/victoria-election-coalition-ousts-labor-after-12-years-premier/)
-
-Jess Wilson's Liberal-National Coalition won a landslide in Australia's second-largest state as Labor collapsed.
+Zelensky called the attack deliberate and asked allies for more sanctions on Russia.
 
 Also that day:
-- [United Fidelity Bank seized; $5.9 billion Indiana lender is largest US failure since 2024](https://weekfold.in/2026/48/united-fidelity-bank-seized-5-9-billion-indiana-lender-is-largest-us/)
-- [Record rain floods northern Peru and Ecuador as powerful El Niño builds](https://weekfold.in/2026/48/record-rain-floods-northern-peru-and-ecuador-as-powerful-el-nino/)
+- [NSA urges immediate switch to new encryption after AI labs report cryptography findings](https://weekfold.in/2026/49/nsa-urges-immediate-switch-to-new-encryption-after-ai-labs-report/)
+- [Ford recalls about 800,000 Bronco Sport and Escape SUVs over carbon monoxide leaks](https://weekfold.in/2026/49/ford-recalls-about-800-000-bronco-sport-and-escape-suvs-over-carbon/)
 
-## Sunday 29 November
+## Thursday 3 December
 
-### [Netanyahu offers Eisenkot first turn as prime minister; two-hour talks "businesslike"](https://weekfold.in/2026/48/netanyahu-offers-eisenkot-first-turn-as-prime-minister-two-hour-talks/)
+### [November 2026 is first month above 2°C of warming, Copernicus data show](https://weekfold.in/2026/49/november-2026-is-first-month-above-2c-of-warming-copernicus-data-show/)
 
-The caretaker prime minister proposed a rotation with his rival going first, but analysts are sceptical and Eisenkot's deadline is days away.
+Preliminary figures put last month at about 2.05°C above pre-industrial levels, helped by a very strong El Niño.
 
 Also that day:
-- [Beach Boys co-founder Mike Love dies aged 85](https://weekfold.in/2026/48/beach-boys-co-founder-mike-love-dies-aged-85/)
+- [Guterres says famine warnings 'flashing red' in Sudan, South Sudan and Somalia](https://weekfold.in/2026/49/guterres-says-famine-warnings-flashing-red-in-sudan-south-sudan-and/)
+- [Supreme Court appears split as it hears challenge to AR-15 bans](https://weekfold.in/2026/49/supreme-court-appears-split-as-it-hears-challenge-to-ar-15-bans/)
+
+## Friday 4 December
+
+### [Papua unrest toll rises to at least 62 dead after independence-anniversary protests](https://weekfold.in/2026/49/papua-unrest-toll-rises-to-at-least-62-dead-after-independence/)
+
+Police say more than 11,000 people were evacuated after two days of riots, killings and arson.
+
+Also that day:
+- [US employers shed 6,000 jobs in November; unemployment falls to 4.0%](https://weekfold.in/2026/49/us-employers-shed-6-000-jobs-in-november-unemployment-falls-to-4-0/)
+- [US F-16 goes down near Strait of Hormuz; pilot rescued, cause unclear](https://weekfold.in/2026/49/us-f-16-goes-down-near-strait-of-hormuz-pilot-rescued-cause-unclear/)
+
+## Saturday 5 December
+
+### [US Army executes Fort Hood gunman Nidal Hasan by firing squad, first since 1945](https://weekfold.in/2026/49/us-army-executes-fort-hood-gunman-nidal-hasan-by-firing-squad-first/)
+
+Hasan, 56, was convicted of killing 13 people in the 2009 shooting; it was the first US military execution since 1961.
+
+Also that day:
+- [Canada beat Jamaica 3-1 to win first CONCACAF women's title since 2010](https://weekfold.in/2026/49/canada-beat-jamaica-3-1-to-win-first-concacaf-womens-title-since-2010/)
+
+## Sunday 6 December
+
+### [Iran says five oil tankers caught fire in Strait of Hormuz; claim unverified](https://weekfold.in/2026/49/iran-says-five-oil-tankers-caught-fire-in-strait-of-hormuz-claim/)
+
+The Revolutionary Guards blamed 'violations'; shipping monitors reported separate incidents off the UAE.
+
+Also that day:
+- [Congo rebels led by Kabila push toward Uvira as thousands flee into Burundi](https://weekfold.in/2026/49/congo-rebels-led-by-kabila-push-toward-uvira-as-thousands-flee-into/)
 
 ---
 
 Every story on Weekfold names its sources. Past weeks: [Previous news](https://weekfold.in/home.html#previous).
 
-Next edition: Sunday 6 December. Made by Narayan Sharma.
+Next edition: Sunday 13 December. Made by Narayan Sharma.
