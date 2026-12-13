@@ -1,4 +1,4 @@
-**Edition 49 · 30 November – 6 December 2026**
+**Edition 50 · 7 – 13 December 2026**
 
 This week's world news, one page for every day. Read it in one sitting and you're up to date.
 
@@ -6,75 +6,73 @@ This week's world news, one page for every day. Read it in one sitting and you'r
 
 ---
 
-## Monday 30 November
+## Monday 7 December
 
-### [Spain's right wins election: PP and Vox top 176-seat majority as Sánchez concedes](https://weekfold.in/2026/49/spains-right-wins-election-pp-and-vox-top-176-seat-majority-as/)
+### [Nigeria's Plateau State attacks kill at least 98 as Berom villages burn](https://weekfold.in/2026/50/nigerias-plateau-state-attacks-kill-at-least-98-as-berom-villages-burn/)
 
-Spain's Socialist prime minister Pedro Sánchez lost power after conservatives and the far-right Vox together passed the majority line.
-
-Also that day:
-- [Duterte pleads not guilty at ICC as drug-war crimes against humanity trial opens](https://weekfold.in/2026/49/duterte-pleads-not-guilty-at-icc-as-drug-war-crimes-against-humanity/)
-
-## Tuesday 1 December
-
-### [Warren Buffett dies at 96; Greg Abel and son Howard already lead Berkshire](https://weekfold.in/2026/49/warren-buffett-dies-at-96-greg-abel-and-son-howard-already-lead/)
-
-Berkshire Hathaway announced that its chairman emeritus died peacefully on Tuesday 1 December.
+A local community group says 98 people died and 11 are missing after two days of attacks on villages in Barkin Ladi, central Nigeria.
 
 Also that day:
-- [Sir Michael Caine dies aged 93, family says he died peacefully at home](https://weekfold.in/2026/49/sir-michael-caine-dies-aged-93-family-says-he-died-peacefully-at-home/)
-- [Pentagon confirms China tested a satellite-attacking weapon in orbit in late October](https://weekfold.in/2026/49/pentagon-confirms-china-tested-a-satellite-attacking-weapon-in-orbit/)
+- [NASA's Roman telescope releases first images, including 300 million stars in one Milky Way mosaic](https://weekfold.in/2026/50/nasas-roman-telescope-releases-first-images-including-300-million/)
+- [England's football regulator opens probe into Manchester City figures after 958-page ruling](https://weekfold.in/2026/50/englands-football-regulator-opens-probe-into-manchester-city-figures/)
 
-## Wednesday 2 December
+## Tuesday 8 December
 
-### [Russian missile hits Kharkiv bus station, killing six; 24 dead across Ukraine](https://weekfold.in/2026/49/russian-missile-hits-kharkiv-bus-station-killing-six-24-dead-across/)
+### [UN Water Conference opens in Abu Dhabi as Guterres says progress is 'far too slow'](https://weekfold.in/2026/50/un-water-conference-opens-in-abu-dhabi-as-guterres-says-progress-is/)
 
-Zelensky called the attack deliberate and asked allies for more sanctions on Russia.
-
-Also that day:
-- [NSA urges immediate switch to new encryption after AI labs report cryptography findings](https://weekfold.in/2026/49/nsa-urges-immediate-switch-to-new-encryption-after-ai-labs-report/)
-- [Ford recalls about 800,000 Bronco Sport and Escape SUVs over carbon monoxide leaks](https://weekfold.in/2026/49/ford-recalls-about-800-000-bronco-sport-and-escape-suvs-over-carbon/)
-
-## Thursday 3 December
-
-### [November 2026 is first month above 2°C of warming, Copernicus data show](https://weekfold.in/2026/49/november-2026-is-first-month-above-2c-of-warming-copernicus-data-show/)
-
-Preliminary figures put last month at about 2.05°C above pre-industrial levels, helped by a very strong El Niño.
+The three-day conference co-hosted by the UAE and Senegal opened with warnings that 2.1 billion people lack safe drinking water.
 
 Also that day:
-- [Guterres says famine warnings 'flashing red' in Sudan, South Sudan and Somalia](https://weekfold.in/2026/49/guterres-says-famine-warnings-flashing-red-in-sudan-south-sudan-and/)
-- [Supreme Court appears split as it hears challenge to AR-15 bans](https://weekfold.in/2026/49/supreme-court-appears-split-as-it-hears-challenge-to-ar-15-bans/)
+- [Ocasio-Cortez says she will run for Senate in 2028, seeking Schumer's seat](https://weekfold.in/2026/50/ocasio-cortez-says-she-will-run-for-senate-in-2028-seeking-schumers/)
+- [China's Tianwen-2 collects sample from asteroid Kamo'oalewa, Earth's 'mini-moon'](https://weekfold.in/2026/50/chinas-tianwen-2-collects-sample-from-asteroid-kamooalewa-earths-mini/)
 
-## Friday 4 December
+## Wednesday 9 December
 
-### [Papua unrest toll rises to at least 62 dead after independence-anniversary protests](https://weekfold.in/2026/49/papua-unrest-toll-rises-to-at-least-62-dead-after-independence/)
+### [Fed raises rates 25 basis points to 4%–4.25% in unanimous vote, signals more hikes in 2027](https://weekfold.in/2026/50/fed-raises-rates-25-basis-points-to-4-4-25-in-unanimous-vote-signals/)
 
-Police say more than 11,000 people were evacuated after two days of riots, killings and arson.
-
-Also that day:
-- [US employers shed 6,000 jobs in November; unemployment falls to 4.0%](https://weekfold.in/2026/49/us-employers-shed-6-000-jobs-in-november-unemployment-falls-to-4-0/)
-- [US F-16 goes down near Strait of Hormuz; pilot rescued, cause unclear](https://weekfold.in/2026/49/us-f-16-goes-down-near-strait-of-hormuz-pilot-rescued-cause-unclear/)
-
-## Saturday 5 December
-
-### [US Army executes Fort Hood gunman Nidal Hasan by firing squad, first since 1945](https://weekfold.in/2026/49/us-army-executes-fort-hood-gunman-nidal-hasan-by-firing-squad-first/)
-
-Hasan, 56, was convicted of killing 13 people in the 2009 shooting; it was the first US military execution since 1961.
+The central bank defied President Trump's call for a 'giant' cut as inflation stays above 3.5%.
 
 Also that day:
-- [Canada beat Jamaica 3-1 to win first CONCACAF women's title since 2010](https://weekfold.in/2026/49/canada-beat-jamaica-3-1-to-win-first-concacaf-womens-title-since-2010/)
+- [Nipah outbreak in India's Telangana kills five; hundreds quarantined in the state's first outbreak](https://weekfold.in/2026/50/nipah-outbreak-in-indias-telangana-kills-five-hundreds-quarantined-in/)
+- [Iraq bans Grand Theft Auto VI and threatens sellers with 30 million dinar fines](https://weekfold.in/2026/50/iraq-bans-grand-theft-auto-vi-and-threatens-sellers-with-30-million/)
 
-## Sunday 6 December
+## Thursday 10 December
 
-### [Iran says five oil tankers caught fire in Strait of Hormuz; claim unverified](https://weekfold.in/2026/49/iran-says-five-oil-tankers-caught-fire-in-strait-of-hormuz-claim/)
+### [Knesset approves Eisenkot government 58–50, ending Netanyahu's tenure as prime minister](https://weekfold.in/2026/50/knesset-approves-eisenkot-government-5850-ending-netanyahus-tenure-as/)
 
-The Revolutionary Guards blamed 'violations'; shipping monitors reported separate incidents off the UAE.
+Gadi Eisenkot, a former army chief, leads a minority coalition that relies on Arab and ultra-Orthodox votes after the 27 October election.
 
 Also that day:
-- [Congo rebels led by Kabila push toward Uvira as thousands flee into Burundi](https://weekfold.in/2026/49/congo-rebels-led-by-kabila-push-toward-uvira-as-thousands-flee-into/)
+- [Navi Pillay receives 2026 Nobel Peace Prize in Oslo as committee chair says 'peace requires justice'](https://weekfold.in/2026/50/navi-pillay-receives-2026-nobel-peace-prize-in-oslo-as-committee/)
+- [Nvidia cuts Jensen Huang's salary to $1 until 2028; filing flags weak financial controls](https://weekfold.in/2026/50/nvidia-cuts-jensen-huangs-salary-to-1-until-2028-filing-flags-weak/)
+
+## Friday 11 December
+
+### [Senate passes stopgap 82–14 hours before deadline, funding government through 19 March](https://weekfold.in/2026/50/senate-passes-stopgap-8214-hours-before-deadline-funding-government/)
+
+A shutdown was averted on Friday after the Senate backed the House's narrow funding patch.
+
+Also that day:
+- [US House passes Iran war powers resolution 213–208 with four Republicans](https://weekfold.in/2026/50/us-house-passes-iran-war-powers-resolution-213208-with-four/)
+- [J.K. Rowling to skip London world premiere of HBO's Harry Potter series on 16 December](https://weekfold.in/2026/50/j-k-rowling-to-skip-london-world-premiere-of-hbos-harry-potter-series/)
+
+## Saturday 12 December
+
+### [Blasts at Serbian explosives plant in Barič kill at least 11 and injure over 1,600](https://weekfold.in/2026/50/blasts-at-serbian-explosives-plant-in-baric-kill-at-least-11-and/)
+
+A chain of explosions at the Prva Iskra factory near Belgrade forced the evacuation of the whole town; sabotage has not been ruled out.
+
+Also that day:
+- [Puigdemont returns to Catalonia after nine years in exile as Supreme Court closes case](https://weekfold.in/2026/50/puigdemont-returns-to-catalonia-after-nine-years-in-exile-as-supreme/)
+
+## Sunday 13 December
+
+### [Geminids meteor shower peaks tonight with dark skies and little moonlight](https://weekfold.in/2026/50/geminids-meteor-shower-peaks-tonight-with-dark-skies-and-little/)
+
+Up to 50 or more meteors an hour are possible from this year's strongest annual shower.
 
 ---
 
 Every story on Weekfold names its sources. Past weeks: [Previous news](https://weekfold.in/home.html#previous).
 
-Next edition: Sunday 13 December. Made by Narayan Sharma.
+Next edition: Sunday 20 December. Made by Narayan Sharma.

@@ -1,0 +1,144 @@
+{
+ "puzzles": [
+  {
+   "title": "The Weekfold Mini · Monday",
+   "grid": [
+    "AGENT",
+    "W#M#I",
+    "ALBUM",
+    "R#E#E",
+    "ERROR"
+   ],
+   "across": {
+    "1": "Spy or representative",
+    "4": "Collection of songs",
+    "5": "Mistake"
+   },
+   "down": {
+    "1": "Conscious of",
+    "2": "Glowing coal",
+    "3": "Kitchen countdown device"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Tuesday",
+   "grid": [
+    "UPSET",
+    "R#T#I",
+    "BEAST",
+    "A#I#L",
+    "NERVE"
+   ],
+   "across": {
+    "1": "Distressed",
+    "4": "Wild animal",
+    "5": "Courage"
+   },
+   "down": {
+    "1": "Of the city",
+    "2": "One step of a flight",
+    "3": "Name of a book"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Wednesday",
+   "grid": [
+    "STORM",
+    "H#U#A",
+    "AFTER",
+    "D#E#C",
+    "EARTH"
+   ],
+   "across": {
+    "1": "Thunder and lightning event",
+    "4": "Following",
+    "5": "Our planet"
+   },
+   "down": {
+    "1": "Spot out of the sun",
+    "2": "Exterior",
+    "3": "Walk in step"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Thursday",
+   "grid": [
+    "IMAGE",
+    "R#B#N",
+    "ADULT",
+    "T#S#R",
+    "ENEMY"
+   ],
+   "across": {
+    "1": "Picture",
+    "4": "Grown-up",
+    "5": "Foe"
+   },
+   "down": {
+    "1": "Very angry",
+    "2": "Mistreat",
+    "3": "Way in"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Friday",
+   "grid": [
+    "YEARS",
+    "O#P#H",
+    "USAGE",
+    "T#R#L",
+    "HOTEL"
+   ],
+   "across": {
+    "1": "Calendar spans",
+    "4": "Way a word is used",
+    "5": "Place to stay overnight"
+   },
+   "down": {
+    "1": "Early life",
+    "2": "Separated",
+    "3": "Nut's outer case"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Saturday",
+   "grid": [
+    "RIGHT",
+    "A#R#R",
+    "LEAVE",
+    "L#C#N",
+    "YIELD"
+   ],
+   "across": {
+    "1": "Correct",
+    "4": "Depart",
+    "5": "Give way"
+   },
+   "down": {
+    "1": "Gathering of supporters",
+    "2": "Elegance",
+    "3": "Fashion direction"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Sunday",
+   "grid": [
+    "EIGHT",
+    "X#L#I",
+    "ALONG",
+    "C#B#H",
+    "TREAT"
+   ],
+   "across": {
+    "1": "Number after seven",
+    "4": "Forward, as in 'come ___'",
+    "5": "Special indulgence"
+   },
+   "down": {
+    "1": "Precise",
+    "2": "Sphere showing the world",
+    "3": "Not loose"
+   }
+  }
+ ]
+}

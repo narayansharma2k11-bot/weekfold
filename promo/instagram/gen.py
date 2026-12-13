@@ -89,7 +89,7 @@ A.append(ad(9, 'cream', '', 'No spin. <em>Just the facts.</em>', 'Plain-English 
 A.append(ad(10, 'navy', '', 'Get Weekfold <em>every Sunday.</em>', 'Free forever. Link in bio.', phone('landing', right=70, w=300, h=420).replace('bottom:86px','bottom:170px') + note('join free', right=130, bottom=600) + big('mega')))
 
 N = [  # THE WEEKLY TASK EDITS THIS LIST: (day index 0-6, story index within day, theme cream/navy/gold, koala pose or None). Pick the 5 biggest stories; no koala on deaths/violence.
- (1, 0, 'navy', 'none'), (0, 0, 'cream', 'point'), (3, 0, 'gold', 'worry'), (3, 2, 'navy', 'magnify'), (5, 1, 'cream', 'wave')]
+ (3, 0, 'navy', 'point'), (5, 0, 'cream', 'none'), (2, 0, 'gold', 'worry'), (0, 1, 'navy', 'lens'), (3, 1, 'cream', 'cheer')]
 NCSS = '''.np{display:flex;flex-direction:column;padding:60px 70px 0}.np .top{margin-bottom:0}.np .r{font:700 26px Roboto;letter-spacing:.14em;text-transform:uppercase;margin-left:auto}
 .np .meta{margin-top:46px;display:flex;align-items:center;gap:16px}.np .meta span{font:500 28px Roboto;opacity:.75}
 .np h2{font:900 92px/1.02 'Playfair Display',serif;letter-spacing:-.03em;margin-top:22px}.np p.d{font:400 38px/1.35 Roboto;margin-top:24px;opacity:.92;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}

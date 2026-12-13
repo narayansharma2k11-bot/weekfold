@@ -1,0 +1,489 @@
+{
+ "number": "50",
+ "range": "7 – 13 Dec 2026",
+ "rangeLong": "7 – 13 December 2026",
+ "next": "Sunday 20 December",
+ "featured": 3,
+ "days": [
+  {
+   "date": "2026-12-07",
+   "lead": {
+    "category": "Conflict",
+    "headline": "Nigeria's Plateau State attacks kill at least 98 as Berom villages burn",
+    "dek": "A local community group says 98 people died and 11 are missing after two days of attacks on villages in Barkin Ladi, central Nigeria.",
+    "body": [
+     "At least 98 people were killed and 11 are missing after attacks on villages in Barkin Ladi local government area in Nigeria's Plateau State, according to Dalyop Solomon Mwantiri, president of the Berom Youth Moulders Association, who gave the figure late on Sunday 6 December. The attacks took place on Thursday and Friday. Local authorities had earlier reported at least 80 deaths, Al Jazeera said, and the victims were buried in a mass grave.",
+     "The villages are home mainly to the Berom people, with a significant Fulani population. Madaki Muhammad, the leader of the Fulani community in Kafi Habu, told AFP that at least 42 members of his community died there. More than 3,000 people have been displaced, according to the Berom group, and earlier reports said more than 1,000 houses, churches and food barns were destroyed. The group's president put the number of burned homes above 2,000.",
+     "It is not clear who carried out the attacks. Plateau Governor Caleb Mutfwang blamed \"terrorists\" mobilised from neighbouring states but offered no evidence, AFP reported. President Bola Tinubu said five security personnel were among the dead. Soldiers and police reached the area but were overpowered in places, and some soldiers sheltered in a mosque with residents while gunmen pinned them down on Friday.",
+     "The governor banned motorcycle movement after 5pm and the sale of petrol in jerrycans. Former vice president Atiku Abubakar urged Tinubu to strengthen protection for the affected communities. Africanews noted that the violence is tied to long-running farmer–herder clashes and disputes over land and mining, and that experts dispute that it is mainly religious. Nigeria is due to hold a presidential election in January, which adds to fears of further unrest."
+    ],
+    "why": "Plateau State has seen repeated mass killings, and a toll near 100 raises pressure on Abuja to protect rural communities before January's election.",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
+     },
+     {
+      "name": "Africanews (AFP)",
+      "url": "https://www.africanews.com/2026/12/08/plateau-attacks-kill-dozens-displace-thousands-in-nigeria/"
+     }
+    ],
+    "image": {
+     "wiki": "Jos"
+    }
+   },
+   "more": [
+    {
+     "category": "Science",
+     "headline": "NASA's Roman telescope releases first images, including 300 million stars in one Milky Way mosaic",
+     "dek": "The $4.3 billion observatory showed seven first views of nebulae, galaxies and the Milky Way's centre, with a field of view at least 100 times Hubble's.",
+     "body": [
+      "NASA released the first images from the Nancy Grace Roman Space Telescope on Monday 7 December at the American Geophysical Union meeting in San Francisco. The set includes a mosaic of the Milky Way's centre containing about 300 million stars, the Carina Nebula complex with about 2.5 million stars in a 1.3-billion-pixel image, the Orion Nebula, the bar of the Large Magellanic Cloud, and the galaxies Fornax A and NGC 1317.",
+      "Roman launched from Kennedy Space Center in Florida on 30 August and now sits at the Sun–Earth Lagrange point 2, about a million miles from Earth. Its 300-megapixel camera sees at least 100 times more sky than Hubble in a single shot while matching its sharpness at some wavelengths. NASA Administrator Jared Isaacman called the images \"nothing short of magical\".",
+      "Commissioning is nearly complete and full science operations are due to begin in early January. The telescope weighs nearly 18,000 pounds, cost about $4.3 billion and has fuel for at least 22 years, against a five-year requirement. Al Jazeera reported it is expected to find around 100,000 new exoplanets and to probe dark matter and dark energy."
+     ],
+     "why": "A telescope that can survey huge areas of sky at Hubble-like sharpness should speed up searches for exoplanets and clues about dark energy.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+      },
+      {
+       "name": "ABC7 (AP)",
+       "url": "https://abc7.com/story/nasa-unveils-1st-images-new-roman-space-telescope/20129454/"
+      }
+     ],
+     "image": {
+      "wiki": "Nancy_Grace_Roman_Space_Telescope"
+     }
+    },
+    {
+     "category": "Sport",
+     "headline": "England's football regulator opens probe into Manchester City figures after 958-page ruling",
+     "dek": "The Premier League published the full reasons for finding City guilty of most of 115 charges; the Independent Football Regulator raised suitability concerns on Monday.",
+     "body": [
+      "The Premier League has published the full 958-page written decision of the independent commission that found Manchester City guilty of all but one of 115 charges of breaching its financial rules, Al Jazeera reported. The decision is dated 18 September, and the breaches cover the 2009-10 to 2022-23 seasons. On Monday 7 December, England's Independent Football Regulator said it had concerns about whether certain named individuals meet its suitability criteria and opened a probe.",
+      "The commission found what it called a \"Disguised Funding Scheme\", in which City's owners paid large parts of sponsorship deals, and about £90 million of staff payments routed through third parties as consultancy agreements. Al Jazeera put the inflation of City's finances at more than £800 million over nine years. Chairman Khaldoon Al Mubarak, chief executive Ferran Soriano, former chief executive Garry Cook and director Simon Pearce were said to be aware of the schemes. Owner Sheikh Mansour was not found to have known.",
+      "City deny wrongdoing and call the ruling unsafe, saying the sponsorships were permissible. The club lodged an appeal on 1 October, which a three-member panel will hear, and a decision is not expected until the new year. If the appeal fails, possible penalties include a fine, a transfer ban and a points deduction, Al Jazeera said."
+     ],
+     "why": "The ruling is the most detailed public account yet of one of English football's biggest financial cases and could reshape how clubs are policed.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know"
+      },
+      {
+       "name": "Sports Illustrated",
+       "url": "https://www.si.com/soccer/premier-league-reveal-full-decision-man-city-financial-breaches"
+      }
+     ],
+     "image": {
+      "wiki": "Etihad_Stadium_(Manchester)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "lead": {
+    "category": "Climate",
+    "headline": "UN Water Conference opens in Abu Dhabi as Guterres says progress is 'far too slow'",
+    "dek": "The three-day conference co-hosted by the UAE and Senegal opened with warnings that 2.1 billion people lack safe drinking water.",
+    "body": [
+     "The United Nations Water Conference opened in Abu Dhabi on Tuesday 8 December. The UAE and Senegal are co-hosts, and Sheikh Khaled bin Mohamed bin Zayed Al Nahyan and Senegalese President Bassirou Diomaye Faye were elected to preside, Khaleej Times reported. The event runs for three days.",
+     "UN Secretary-General António Guterres said progress on water is \"far too slow\". The UN says 2.1 billion people lack safely managed drinking water and 3.4 billion lack safely managed sanitation, and The National reported a funding gap of more than $130 billion a year to reach universal access. Guterres said water must never be used as a weapon of war and called on every major AI company to disclose its carbon, water and land footprint by 2030, noting that demand from AI data centres is adding to the strain.",
+     "UAE Assistant Minister Abdulla Balalaa told delegates that $43.2 billion in water financing had been secured. Conference Secretary-General Li Junhua said water action may be easier to agree than climate action, after COP31 in Turkey in November ended without a consensus agreement, The National reported. The next conference is due in Dushanbe in 2028."
+    ],
+    "why": "With billions still without safe water and sanitation, the conference is a test of whether pledges turn into money and projects.",
+    "sources": [
+     {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/08/guterres-warns-action-on-water-is-far-too-slow-as-abu-dhabi-event-begins/"
+     },
+     {
+      "name": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/environment/432-billion-financing-secured-un-water-conference"
+     }
+    ],
+    "image": {
+     "wiki": "Abu_Dhabi"
+    }
+   },
+   "more": [
+    {
+     "category": "Politics",
+     "headline": "Ocasio-Cortez says she will run for Senate in 2028, seeking Schumer's seat",
+     "dek": "The New York congresswoman made the announcement two days after Chuck Schumer said he will not seek re-election.",
+     "body": [
+      "Representative Alexandria Ocasio-Cortez, a New York Democrat, said on Tuesday 8 December in a video and email that she will run for the US Senate in 2028 to succeed Chuck Schumer. \"Today I am declaring my intention to run for the United States Senate in 2028,\" she said, according to WABE. Her move settles speculation about whether she would instead enter the 2028 presidential field.",
+      "Schumer, 76, announced on Sunday 6 December that he will not seek re-election when his term ends in January 2029, ending a congressional career of nearly five decades. He has led Senate Democrats since 2017. Ocasio-Cortez represents New York's 14th district and was first elected in 2018 at age 29, defeating longtime incumbent Joe Crowley in a primary.",
+      "Senators Chris Van Hollen and Richard Blumenthal welcomed the news, while Adam Green of the Progressive Change Campaign Committee called it \"an intention, not a final decision\". WABE reported that her choice leaves an opening on the progressive side of the 2028 presidential race, where Bernie Sanders, 85, has ruled out another run. On the Republican side, donor John Catsimatidis has said he is considering a run."
+     ],
+     "why": "A Senate bid by one of the Democratic Party's best-known progressives shapes both New York's 2028 race and the party's presidential field.",
+     "sources": [
+      {
+       "name": "TheGrio",
+       "url": "https://thegrio.com/2026/12/08/alexandria-ocasio-cortez-senate-run-2028/"
+      },
+      {
+       "name": "WABE",
+       "url": "https://www.wabe.org/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer/"
+      }
+     ],
+     "image": {
+      "wiki": "Alexandria_Ocasio-Cortez"
+     }
+    },
+    {
+     "category": "Science",
+     "headline": "China's Tianwen-2 collects sample from asteroid Kamo'oalewa, Earth's 'mini-moon'",
+     "dek": "The probe touched down on 5 December and took its first sample; a capsule is due to bring material back in 2027.",
+     "body": [
+      "China's space agency announced that the Tianwen-2 spacecraft touched down on the near-Earth asteroid Kamo'oalewa on 5 December and collected its first sample, the Planetary Society reported. The probe matched the asteroid's rotation from about 30 metres above the surface, and a mechanical arm with a nozzle then made contact, according to a KRDO report. The method is a touch-and-go similar to those used by Japan's Hayabusa and NASA's OSIRIS-REx.",
+      "Kamo'oalewa, also known as 2016 HO3, is a quasi-satellite of Earth and may be a chunk of the Moon thrown out by an ancient impact. Images suggest it is only about 20 metres long. Tianwen-2 launched on 29 May 2025.",
+      "A second sampling attempt is planned using an untested \"anchor-and-attach\" method, which the probe must carry out autonomously because of communication delays. A return capsule is expected to bring the material to Earth in 2027, with the Planetary Society saying by the end of that year."
+     ],
+     "why": "Samples from a possible lunar fragment could help test theories about the Moon's history and about how to handle small asteroids.",
+     "sources": [
+      {
+       "name": "The Planetary Society",
+       "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
+      },
+      {
+       "name": "KRDO",
+       "url": "https://krdo.com/news/2026/12/08/video-shows-chinas-tianwen-2-spacecraft-successfully-grabbing-sample-from-an-asteroid/"
+      }
+     ],
+     "image": {
+      "wiki": "Xichang_Satellite_Launch_Center"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "lead": {
+    "category": "Business",
+    "headline": "Fed raises rates 25 basis points to 4%–4.25% in unanimous vote, signals more hikes in 2027",
+    "dek": "The central bank defied President Trump's call for a 'giant' cut as inflation stays above 3.5%.",
+    "body": [
+     "The US Federal Reserve raised its benchmark interest rate by a quarter of a percentage point to a range of 4.00% to 4.25% on Wednesday 9 December. The vote was unanimous, 12–0. In October, ten officials had voted to hold and two had wanted an increase, StockAnalysis reported.",
+     "Officials' median projection shows two more quarter-point increases in 2027, taking the rate to about 4.6% by the end of that year, and 17 of 18 officials expect higher rates then. The Fed's preferred inflation gauge, the PCE price index, rose 3.8% in the 12 months to October, up from 3.6% in September. The statement still calls inflation elevated, and it now says the increase should help return inflation to the 2% goal.",
+     "President Donald Trump had pushed for a \"giant\" rate cut before the meeting, according to Virginia Business, citing the Associated Press. He chose Kevin Warsh as Fed chair earlier this year and expected lower borrowing costs. Virginia Business reported that officials project inflation easing from 3.7% this year to 2.4%, and rates falling in 2028. The next Fed meeting is on 27 January 2027."
+    ],
+    "why": "Higher rates make mortgages, car loans and business borrowing more expensive and show the Fed is prepared to act against political pressure.",
+    "sources": [
+     {
+      "name": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+     },
+     {
+      "name": "Virginia Business (AP)",
+      "url": "https://virginiabusiness.com/fed-raises-interest-rates-quarter-point-signals-hikes-2027/"
+     }
+    ],
+    "image": {
+     "wiki": "Marriner_S._Eccles_Federal_Reserve_Board_Building"
+    }
+   },
+   "more": [
+    {
+     "category": "Health",
+     "headline": "Nipah outbreak in India's Telangana kills five; hundreds quarantined in the state's first outbreak",
+     "dek": "Six people have tested positive for the deadly virus in Jagtial and Karimnagar districts, and authorities suspect contaminated palm toddy.",
+     "body": [
+      "Authorities in the southern Indian state of Telangana are racing to contain a Nipah virus outbreak that has killed five people. Of 64 people tested, six were positive, and five of them died, Reuters reported on 10 December. The cases are in Jagtial and Karimnagar districts and began with a gathering in Jagtial last month. It is Telangana's first Nipah outbreak and the third Indian state with known cases, after Kerala and West Bengal.",
+      "Officials suspect palm toddy, a fermented sap drink, was contaminated by fruit bats. Toddy collection and sale have been suspended in the two districts. By Friday 11 December, 209 people had been tested and 203 were negative, with 447 in home quarantine and 252 in hospital quarantine. A national outbreak-response team advised 20 days of monitoring, and the state health department called reports of spread to Hyderabad \"completely false\".",
+      "Nipah spreads from animals to people and through close contact. The World Health Organization says it kills 40 to 75 percent of those infected and that there is no approved vaccine."
+     ],
+     "why": "Nipah has a very high fatality rate and no vaccine, so early quarantine and contact tracing are the main defences.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
+      },
+      {
+       "name": "Khaleej Times (Reuters)",
+       "url": "https://www.khaleejtimes.com/asia/india-nipah-outbreak-death-toll-rises-to-5"
+      }
+     ],
+     "image": {
+      "wiki": "Hyderabad,_India"
+     }
+    },
+    {
+     "category": "Culture",
+     "headline": "Iraq bans Grand Theft Auto VI and threatens sellers with 30 million dinar fines",
+     "dek": "The media regulator says the game's violent and criminal content harms society, particularly children.",
+     "body": [
+      "Iraq's Communications and Media Commission has banned Grand Theft Auto VI, announced on Wednesday 9 December. The regulator said the move is meant to protect society, particularly children, from harmful digital content. The National reported the game contains scenes of crime, assault and violence that the commission says breach public morals and social values.",
+      "Anyone selling or distributing the game faces fines of 30 million Iraqi dinars, about $20,000, per violation. The commission said it would contact the developer, publisher and online stores to stop sales in the country, and urged parents to discourage children from playing. Al Jazeera reported no response yet from Rockstar Games.",
+      "The game was released on 19 November after a 13-year gap. Al Jazeera reported it scored 99 out of 100 on Metacritic and sold an estimated 60 million copies, with $3.8 billion in sales in its first week."
+     ],
+     "why": "The ban shows how even record-breaking global releases can run into national content rules.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi"
+      },
+      {
+       "name": "The National",
+       "url": "https://www.thenationalnews.com/news/mena/2026/12/09/iraq-bans-gta-6-and-threatens-30-million-dinar-fines-for-sellers/"
+      }
+     ],
+     "image": {
+      "wiki": "Baghdad"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "lead": {
+    "category": "World",
+    "headline": "Knesset approves Eisenkot government 58–50, ending Netanyahu's tenure as prime minister",
+    "dek": "Gadi Eisenkot, a former army chief, leads a minority coalition that relies on Arab and ultra-Orthodox votes after the 27 October election.",
+    "body": [
+     "Israel's Knesset voted 58 to 50 on Thursday 10 December to approve a government led by Gadi Eisenkot, ending Benjamin Netanyahu's long tenure as prime minister. Eleven lawmakers abstained, according to AP reporting carried by GV Wire. Supporters included Yesh Atid, Yisrael Beiteinu and the Democrats, the ultra-Orthodox United Torah Judaism party (UTJ), and the Arab Raam party, Al-Monitor reported, while all 11 members of the Arab Joint List abstained. Five would-be coalition members voted against, including former prime minister Naftali Bennett, who said the UTJ deal betrayed soldiers and reservists.",
+     "Eisenkot, a retired general who was military chief from 2015 to 2019, joined Netanyahu's war cabinet after the 7 October 2023 attack and resigned in June 2024, saying politics was shaping war decisions. He founded the Yashar party in September 2025. President Isaac Herzog tasked him with forming a government on 8 November, 12 days after the election. Netanyahu served as prime minister for more than 19 years in total.",
+     "Key posts went to Avigdor Liberman at defence, Yair Lapid at foreign affairs, Liran Avisar Ben-Horin at finance and Yair Golan at national security, Al-Monitor reported. At its first meeting the government approved an eight-member security cabinet, and i24NEWS said Eisenkot spoke with US President Donald Trump, who told Channel 12 he had invited him to the White House.",
+     "Netanyahu accused the opposition of forming a \"government of the Muslim Brotherhood\" because of its reliance on Arab lawmakers. By Saturday, right-wing demonstrators had blocked Tel Aviv's Ayalon Highway, and police arrested 24 people, the Times of Israel reported. Eisenkot has invited parties outside the coalition to join in the coming days."
+    ],
+    "why": "A new prime minister with a thin majority will have to manage the Gaza and Iran fronts while holding together a coalition of unlikely partners.",
+    "sources": [
+     {
+      "name": "GV Wire (AP)",
+      "url": "https://gvwire.com/2026/12/10/israels-knesset-approves-eisenkot-government-in-58-50-vote-ending-netanyahus-tenure/"
+     },
+     {
+      "name": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-becomes-israels-prime-minister-ousting-netanyahu"
+     },
+     {
+      "name": "i24NEWS",
+      "url": "https://www.i24news.tv/en/news/israel-election-s-2026/artc-we-aim-to-bring-israel-to-the-place-it-deserves-eisenkot-opens-first-cabinet-meeting-following-call-with-trump"
+     }
+    ],
+    "image": {
+     "wiki": "Gadi_Eisenkot"
+    }
+   },
+   "more": [
+    {
+     "category": "World",
+     "headline": "Navi Pillay receives 2026 Nobel Peace Prize in Oslo as committee chair says 'peace requires justice'",
+     "dek": "The South African jurist was honoured for her work on international law and accountability for atrocities.",
+     "body": [
+      "South African jurist Navi Pillay received the 2026 Nobel Peace Prize at Oslo City Hall on Thursday 10 December. The Norwegian Nobel Committee, which announced her as laureate on 9 October, honoured her \"work to advance peace and international law\". She was a judge at the International Criminal Tribunal for Rwanda and the International Criminal Court and served as UN High Commissioner for Human Rights from 2008 to 2014.",
+      "Committee chair Jørgen Watne Frydnes highlighted her role at the Rwanda tribunal, which helped establish that rape and sexual violence can be genocide and crimes against humanity. In his speech he argued that \"peace requires justice\" and urged political leaders to stop attacking legal institutions and to lift sanctions on judges, the Nobel Prize website said.",
+      "Daily Maverick reported that guests included Prime Minister Jonas Gahr Støre and former laureates Denis Mukwege and Malala Yousafzai."
+     ],
+     "why": "The prize puts international criminal law and the courts that enforce it at the centre of this year's peace debate.",
+     "sources": [
+      {
+       "name": "Nobel Prize",
+       "url": "https://www.nobelprize.org/prizes/peace/2026/ceremony-speech/"
+      },
+      {
+       "name": "Daily Maverick",
+       "url": "https://dailymaverick.co.za/article/2026-12-10-honouring-the-courage-to-make-peace"
+      }
+     ],
+     "image": {
+      "wiki": "Navi_Pillay"
+     }
+    },
+    {
+     "category": "Tech",
+     "headline": "Nvidia cuts Jensen Huang's salary to $1 until 2028; filing flags weak financial controls",
+     "dek": "The chipmaker's board approved the cut after Huang's brief resignation, and disclosed possible export-control penalties.",
+     "body": [
+      "Nvidia said in a filing on Wednesday 9 December that chief executive Jensen Huang will receive a base salary of $1 a year, with no cash bonus and no new equity awards, through fiscal 2028, which ends in January 2028. The Next Web reported the board's compensation committee approved the change on 7 December and described it as the price of his return.",
+      "Huang resigned on 11 November over violations of the company's code of conduct and conflict-of-interest policy and was reinstated about 11 days later, giving up unvested equity worth about $189 million. The board opened an independent investigation on 8 November into his relationship with a former executive of Megaspeed, a Singapore data-centre firm now blacklisted in the US, whom some US officials accuse of links to Chinese intelligence; China denies the allegation, Al Jazeera reported.",
+      "Nvidia's delayed quarterly report disclosed material weaknesses in internal controls over financial reporting and said it was \"reasonably possible\" the company could face penalties for violating US export controls. Chief financial officer Colette Kress, who was interim chief executive, received a $250,000 payment and restricted stock with a $20 million target value. Al Jazeera reported Nvidia's shares have fallen more than 40% from their October peak."
+     ],
+     "why": "The case tests governance at the world's most valuable chipmaker, which sits at the centre of US–China technology controls.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by"
+      },
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/nvidia-huang-salary-1-dollar-fiscal-2028"
+      }
+     ],
+     "image": {
+      "wiki": "Jensen_Huang"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "lead": {
+    "category": "Politics",
+    "headline": "Senate passes stopgap 82–14 hours before deadline, funding government through 19 March",
+    "dek": "A shutdown was averted on Friday after the Senate backed the House's narrow funding patch.",
+    "body": [
+     "The US Senate passed a stopgap spending bill by 82 votes to 14 on Friday 11 December, hours before a midnight deadline, averting a government shutdown, KPTV reported. The bill funds most agencies through 19 March and now goes to President Donald Trump, who has indicated he will sign it. It also provides full-year funding for the Department of Veterans Affairs, military construction and the legislative branch.",
+     "Earlier in the week the Senate had failed 45 to 50 to advance a different stopgap bill that needed 60 votes, Democracy Now reported. Bloomberg Government said talks on a larger megabill stalled and senators conceded the House's short-term patch was the most viable way to avoid a shutdown.",
+     "The deal postpones the larger fight over government spending to the spring."
+    ],
+    "why": "Funding runs only until March, so the next showdown over the federal budget is about three months away.",
+    "sources": [
+     {
+      "name": "KPTV",
+      "url": "https://www.kptv.com/2026/12/11/senate-vote-avoiding-government-shutdown/?outputType=amp"
+     },
+     {
+      "name": "Bloomberg Government",
+      "url": "https://news.bgov.com/bloomberg-government-news/funding-cliff-hours-away-as-congress-nears-fix-shutdown-tracker"
+     }
+    ],
+    "image": {
+     "wiki": "United_States_Capitol"
+    }
+   },
+   "more": [
+    {
+     "category": "Conflict",
+     "headline": "US House passes Iran war powers resolution 213–208 with four Republicans",
+     "dek": "The symbolic measure directs President Trump to withdraw US forces from unauthorised operations against Iran.",
+     "body": [
+      "The US House of Representatives passed a war powers resolution on Thursday 10 December by 213 votes to 208, directing President Donald Trump to withdraw US forces from hostilities against Iran unless Congress authorises the use of force. Four Republicans joined Democrats: Thomas Massie, Warren Davidson, Brian Fitzpatrick and Nancy Mace, Al Jazeera reported. Massie sponsored it with Democrat Ro Khanna.",
+      "The measure invokes the 1973 War Powers Resolution but sets no withdrawal deadline and does not cut funding for the war, and the Times of Israel called it symbolic. The administration strongly opposed it, arguing it lacks the force of law and infringes the president's authority. On Truth Social, Trump said the US is \"winning the war with Iran\". Stars and Stripes said it was unclear whether the Senate would take it up before year's end, after rejecting an earlier House-passed resolution in November."
+     ],
+     "why": "Congress is repeatedly challenging the war, but without a Senate vote or funding cuts it has little immediate effect.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+      },
+      {
+       "name": "Stars and Stripes",
+       "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+      }
+     ],
+     "image": {
+      "wiki": "Thomas_Massie"
+     }
+    },
+    {
+     "category": "Culture",
+     "headline": "J.K. Rowling to skip London world premiere of HBO's Harry Potter series on 16 December",
+     "dek": "The author, an executive producer, said 'Have a great time!' as protests over her views have followed the franchise.",
+     "body": [
+      "J.K. Rowling will not attend the world premiere of HBO's Harry Potter television series in London on 16 December, Variety reported. She quote-posted on X on Friday 11 December a photo of premiere preparations shared by her agent Neil Blair, writing \"Have a great time!\" and sending congratulations to everyone involved, PinkNews reported. No reason was given.",
+      "The premiere is at Leicester Square. Protests over Rowling's views on gender have targeted franchise events in London, including a gala for the stage show Harry Potter and the Cursed Child in October and the Oxford Street store, and Deadline reported HBO has security plans for the premiere, according to PinkNews.",
+      "The first season, Harry Potter and the Philosopher's Stone, premieres on HBO and HBO Max on 25 December with two episodes, and remaining episodes of the eight-episode season follow weekly on Sundays. A second season based on Chamber of Secrets has been confirmed."
+     ],
+     "why": "The series is one of HBO's biggest bets, and Rowling's absence shows how the author's views continue to shadow the franchise.",
+     "sources": [
+      {
+       "name": "Variety",
+       "url": "https://au.variety.com/2026/tv/news/jk-rowling-harry-potter-premiere-london-43594/"
+      },
+      {
+       "name": "PinkNews",
+       "url": "https://www.thepinknews.com/2026/12/11/jk-rowling-harry-potter-premiere-2026/"
+      }
+     ],
+     "image": {
+      "wiki": "J._K._Rowling"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "lead": {
+    "category": "World",
+    "headline": "Blasts at Serbian explosives plant in Barič kill at least 11 and injure over 1,600",
+    "dek": "A chain of explosions at the Prva Iskra factory near Belgrade forced the evacuation of the whole town; sabotage has not been ruled out.",
+    "body": [
+     "Explosions at the Prva Iskra explosives factory in Barič, about 30 kilometres from Belgrade, killed at least 11 people, including a firefighter, and injured more than 1,600 around 3:30am local time on Saturday 12 December, ABC News (Australia) reported. Al Jazeera put the number of injured above 1,700. Serbia's health ministry said 122 people remained in hospital, and 14 Chinese nationals were among the injured.",
+     "The factory director said the first blast happened in the explosives drying facility and set off a chain of further explosions. Authorities evacuated the town of about 6,000 residents over fears of more blasts, declared a state of emergency in the Obrenovac municipality and warned that drinking water had been contaminated. Serbia declared three days of national mourning.",
+     "The cause is unknown. Acting Defence Minister Bratislav Gašić said officials were \"not ruling out any possibility, including the possibility of sabotage\", and President Aleksandar Vučić called the explosions \"very suspicious\". The organised crime prosecutor's office is investigating with police and the army. Prva Iskra is a state-owned plant founded in 1938 that supplies the defence supply chain. By Sunday rescuers had found two more bodies, bringing the death toll to 13, CTV News reported.",
+     "Ursula von der Leyen offered EU help and Emmanuel Macron sent condolences, Al Jazeera reported. The disaster comes while Serbia awaits a new government after October's elections."
+    ],
+    "why": "The scale of the injuries, thousands evacuated and an open sabotage question make it one of Europe's worst industrial disasters in years.",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+     },
+     {
+      "name": "ABC News (Australia)",
+      "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
+     },
+     {
+      "name": "CTV News",
+      "url": "https://www.ctvnews.ca/world/article/serbian-rescuers-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/"
+     }
+    ],
+    "image": {
+     "wiki": "Obrenovac"
+    }
+   },
+   "more": [
+    {
+     "category": "Politics",
+     "headline": "Puigdemont returns to Catalonia after nine years in exile as Supreme Court closes case",
+     "dek": "The former Catalan president flew home from Brussels to a welcome at the regional parliament.",
+     "body": [
+      "Carles Puigdemont, the former Catalan president who has lived in Belgium since fleeing Spain after the 2017 independence referendum, returned to Catalonia on Saturday 12 December, the Times of Israel reported. He planned to fly from Brussels to Barcelona and go straight to the Catalan Parliament, Catalan News said.",
+      "Spain's Supreme Court shelved the criminal case against him last month under an amnesty law that the Socialist government and Catalan separatist parties approved in 2024. He had faced charges of embezzling public money to hold the 2017 vote, which he denies. Catalan News said the case was also closed against Toni Comín and Lluís Puig.",
+      "Puigdemont plans to attend parliament sessions on 15 and 16 December and to give a speech on 17 December on how the independence movement should change strategy. He wrote on X that the movement is \"more divided\" and must reach younger Catalans. Al Jazeera noted that voters now focus more on housing and immigration, and that Alberto Núñez Feijóo's Popular Party, which won last month's general election, needs Vox to form a government."
+     ],
+     "why": "His return tests whether Catalan independence can again drive Spanish politics under a likely conservative–far-right government.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont"
+      },
+      {
+       "name": "Catalan News",
+       "url": "https://www.catalannews.com/politics/item/puigdemont-to-return-to-catalonia-on-december-12-after-nine-years-in-exile-in-belgium"
+      },
+      {
+       "name": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
+      }
+     ],
+     "image": {
+      "wiki": "Carles_Puigdemont"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "lead": {
+    "category": "Science",
+    "headline": "Geminids meteor shower peaks tonight with dark skies and little moonlight",
+    "dek": "Up to 50 or more meteors an hour are possible from this year's strongest annual shower.",
+    "body": [
+     "The Geminid meteor shower peaks overnight from Sunday 13 December into Monday 14 December, according to NASA. The shower is active from 4 to 17 December. Under clear, dark skies, observers can expect about 50 meteors an hour, and EarthSky gave a zenithal hourly rate of 120 under ideal conditions, with the estimated peak around 14:00 UTC on 14 December.",
+     "The Geminids are unusual because their parent body is the asteroid 3200 Phaethon rather than a comet, though EarthSky said Phaethon may be a dormant or extinct comet. A waxing crescent Moon, about 18% lit, sets around 9pm, so moonlight should interfere little this year.",
+     "NASA's advice is to get away from lights, start before midnight, give your eyes at least 30 minutes to adapt, avoid bright screens and watch the open sky rather than looking only at the constellation Gemini. Telescopes and binoculars are not needed. Best viewing is around 2 to 3am local time."
+    ],
+    "why": "With the Moon out of the way, this is one of the best chances of the year for an easy, naked-eye astronomy night.",
+    "sources": [
+     {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/"
+     },
+     {
+      "name": "EarthSky",
+      "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/?ftag=YHF4eb9d17"
+     }
+    ],
+    "image": {
+     "wiki": "Geminids"
+    }
+   },
+   "more": []
+  }
+ ]
+}
