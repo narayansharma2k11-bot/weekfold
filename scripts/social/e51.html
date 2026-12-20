@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="pastel.css"><style>
+.story.p{height:1350px;margin-bottom:40px}
+.story.p .chip{top:56px}.story.p .url{bottom:48px}
+.cat{position:absolute;left:70px;font:800 26px 'Inter';letter-spacing:.14em;text-transform:uppercase;background:#121212;color:#fff;padding:10px 20px;border-radius:12px}
+.h{position:absolute;left:70px;right:70px;font:900 76px/1.04 'Inter Display','Inter';letter-spacing:-.02em;margin:0}
+.sm{position:absolute;left:70px;right:70px;font:400 40px/1.38 'Inter';color:#2a2830;margin:0}
+.sm b{font-weight:700}
+.src{position:absolute;left:70px;font:600 28px 'Inter';color:#4a4752;letter-spacing:.02em}
+.kl{position:absolute}
+.kl img{display:block;width:100%}
+.pop{position:absolute;right:70px;font:900 130px/1 'Inter Display';letter-spacing:-.03em;color:var(--ac)}
+.pop span{display:block;font:600 30px/1.2 'Inter';color:#3a3744;letter-spacing:0;margin-top:8px;text-align:right}
+</style></head><body>
+<script src="pastel.js"></script><script>
+// 5 biggest stories of edition 51. k = koala pose (none for deaths/violence).
+const N=[
+ {id:'01',bg:'lav',cat:'Politics',h:'Congress overrides Trump’s Epstein files veto',s:'The House voted <b>415-5</b> and the Senate <b>98-1</b>, the first veto override of Trump’s second term. Survivors and state attorneys general can now sue the Justice Department over withheld files.',src:'Source: The Wrap, AP',k:'shock',kw:330,pop:['98-1','Senate vote to override']},
+ {id:'02',bg:'sky',cat:'World',h:'Philippine Senate removes VP Sara Duterte for life',s:'Fifteen senators voted to convict her over <b>more than 817 million pesos</b> in unexplained wealth. She is barred from public office, ending her 2028 presidential bid.',src:'Source: PBS NewsHour, The National',k:'read',kw:380,pop:['15-4','Senate verdict']},
+ {id:'03',bg:'mint',cat:'Conflict',h:'Japan approves a ¥66.3 trillion five-year defence buildup',s:'The cabinet backed <b>¥66.3 trillion</b> in core defence spending over five years and will study nuclear-powered submarines. China accused Tokyo of “neo-militarism”.',src:'Source: Anadolu, The Defense Post',k:'globe',kw:290,pop:['¥66.3tn','five-year defence plan']},
+ {id:'04',bg:'peach',cat:'Tech',h:'Four US states sue OpenAI, Google, Meta and Anthropic',s:'New Mexico, Rhode Island, Kentucky and New Hampshire ask a court to <b>halt high-risk AI releases</b> until independent experts verify they are safe.',src:'Source: NPR',k:'magnify',kw:300,pop:['9','AI companies sued']},
+ {id:'05',bg:'butter',cat:'World',h:'Gansu earthquake kills at least 62 in northwest China',s:'The magnitude 5.8 quake struck Huining county before dawn. More than <b>6,300 homes</b> were damaged and rescuers worked through snow and freezing cold.',src:'Source: Al Jazeera, People’s Daily',k:null,pop:['62','people killed']}
+];
+let out='';
+for(const n of N){
+ const kimg=(w,x,y)=>n.k?`<div class="kl" style="left:${x}px;top:${y}px;width:${w}px"><img src="koala/${n.k}.webp"></div>`:'';
+ // 1080x1350 portrait post
+ out+=story('p'+n.id,n.bg+' p',
+  `<div class="cat" style="top:150px">${n.cat}</div>`+
+  `<h1 class="h" style="top:215px">${n.h}</h1>`+
+  `<p class="sm" style="top:560px">${n.s}</p>`+
+  `<div class="pop" style="top:900px">${n.pop[0]}<span>${n.pop[1]}</span></div>`+
+  `<div class="src" style="top:1230px">${n.src}</div>`+
+  (n.k?kimg(n.kw*.75,80,900):'')+spark(900,160,'#f7c948',44));
+ // 1080x1920 story slide (keeps IG UI safe zones: chip at 236, url at 262 from bottom)
+ out+=story('s'+n.id,n.bg,
+  `<div class="cat" style="top:340px">${n.cat}</div>`+
+  `<h1 class="h" style="top:420px;font-size:92px">${n.h}</h1>`+
+  `<p class="sm" style="top:900px;font-size:44px">${n.s}</p>`+
+  `<div class="pop" style="top:1290px">${n.pop[0]}<span>${n.pop[1]}</span></div>`+
+  `<div class="src" style="top:1632px">${n.src}</div>`+
+  (n.k?kimg(n.kw*.9,70,1250):'')+spark(900,350,'#f7c948',50)+spark(120,1180,'#ff8fa3',36));
+}
+document.write(out);
+</script></body></html>

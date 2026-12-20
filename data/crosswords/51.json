@@ -1,0 +1,144 @@
+{
+ "puzzles": [
+  {
+   "title": "The Weekfold Mini · Monday",
+   "grid": [
+    "ASSET",
+    "L#P#H",
+    "LEAVE",
+    "O#R#R",
+    "WHERE"
+   ],
+   "across": {
+    "1": "Something valuable you own",
+    "4": "Depart",
+    "5": "In what place?"
+   },
+   "down": {
+    "1": "Permit",
+    "2": "Extra, or to show mercy",
+    "3": "Not here"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Tuesday",
+   "grid": [
+    "GRASS",
+    "L#R#L",
+    "ALIVE",
+    "S#S#E",
+    "STEEP"
+   ],
+   "across": {
+    "1": "Lawn cover",
+    "4": "Not dead",
+    "5": "Sharply sloped"
+   },
+   "down": {
+    "1": "Window material",
+    "2": "Get up",
+    "3": "Rest at night"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Wednesday",
+   "grid": [
+    "STRAW",
+    "H#A#O",
+    "ENTER",
+    "L#I#L",
+    "FLOOD"
+   ],
+   "across": {
+    "1": "Drinking tube",
+    "4": "Go in",
+    "5": "Overflowing water"
+   },
+   "down": {
+    "1": "Place for books",
+    "2": "Comparison of two numbers",
+    "3": "The Earth"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Thursday",
+   "grid": [
+    "LOOSE",
+    "A#P#V",
+    "THEME",
+    "E#R#N",
+    "REACT"
+   ],
+   "across": {
+    "1": "Not tight",
+    "4": "Central topic",
+    "5": "Respond"
+   },
+   "down": {
+    "1": "Not now",
+    "2": "Sung drama",
+    "3": "Occasion"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Friday",
+   "grid": [
+    "PLAZA",
+    "E#W#G",
+    "AWAKE",
+    "C#R#N",
+    "ELECT"
+   ],
+   "across": {
+    "1": "Public square",
+    "4": "Not sleeping",
+    "5": "Choose by vote"
+   },
+   "down": {
+    "1": "Absence of war",
+    "2": "Conscious of",
+    "3": "Spy or representative"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Saturday",
+   "grid": [
+    "GRAND",
+    "R#C#I",
+    "OUTER",
+    "S#O#T",
+    "SORRY"
+   ],
+   "across": {
+    "1": "Impressive",
+    "4": "Farther from the centre",
+    "5": "Apologetic"
+   },
+   "down": {
+    "1": "Total before deductions",
+    "2": "Stage performer",
+    "3": "Not clean"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Sunday",
+   "grid": [
+    "PASTA",
+    "H#P#L",
+    "ALERT",
+    "S#N#E",
+    "ELDER"
+   ],
+   "across": {
+    "1": "Spaghetti, for one",
+    "4": "Watchful",
+    "5": "Older person"
+   },
+   "down": {
+    "1": "Stage",
+    "2": "Use money",
+    "3": "Change"
+   }
+  }
+ ]
+}
