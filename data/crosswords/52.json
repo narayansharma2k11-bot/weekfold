@@ -1,0 +1,144 @@
+{
+ "puzzles": [
+  {
+   "title": "The Weekfold Mini · Monday",
+   "grid": [
+    "SMART",
+    "W#P#O",
+    "ARROW",
+    "R#O#E",
+    "MINOR"
+   ],
+   "across": {
+    "1": "Clever",
+    "4": "Shot from a bow",
+    "5": "Under age, or not major"
+   },
+   "down": {
+    "1": "Cloud of bees",
+    "2": "Kitchen cover-up",
+    "3": "Tall narrow building"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Tuesday",
+   "grid": [
+    "OTHER",
+    "A#E#H",
+    "SANDY",
+    "I#C#M",
+    "SIEGE"
+   ],
+   "across": {
+    "1": "Not this one",
+    "4": "Like a beach",
+    "5": "Long military blockade"
+   },
+   "down": {
+    "1": "Desert water spot",
+    "2": "From here, or therefore",
+    "3": "Match in sound, like cat and hat"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Wednesday",
+   "grid": [
+    "PLUMB",
+    "O#N#U",
+    "UNITY",
+    "N#O#E",
+    "DINER"
+   ],
+   "across": {
+    "1": "Exactly vertical",
+    "4": "Being as one",
+    "5": "Roadside restaurant"
+   },
+   "down": {
+    "1": "Unit of weight",
+    "2": "Trade group",
+    "3": "One who purchases"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Thursday",
+   "grid": [
+    "AWARD",
+    "R#T#E",
+    "METAL",
+    "O#I#A",
+    "ROCKY"
+   ],
+   "across": {
+    "1": "Prize",
+    "4": "Iron or copper",
+    "5": "Full of stones"
+   },
+   "down": {
+    "1": "Knight's protection",
+    "2": "Room under the roof",
+    "3": "Hold up"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Friday",
+   "grid": [
+    "CLASS",
+    "L#V#M",
+    "AROMA",
+    "M#I#L",
+    "PEDAL"
+   ],
+   "across": {
+    "1": "School lesson",
+    "4": "Pleasant smell",
+    "5": "Press with the foot, on a bike"
+   },
+   "down": {
+    "1": "Tool that grips tight",
+    "2": "Steer clear of",
+    "3": "Not big"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Saturday",
+   "grid": [
+    "BRASS",
+    "I#M#W",
+    "STORE",
+    "O#N#E",
+    "NIGHT"
+   ],
+   "across": {
+    "1": "Copper-zinc alloy",
+    "4": "Shop",
+    "5": "When stars come out"
+   },
+   "down": {
+    "1": "American buffalo",
+    "2": "In the middle of",
+    "3": "Sugary"
+   }
+  },
+  {
+   "title": "The Weekfold Mini · Sunday",
+   "grid": [
+    "LABEL",
+    "O#R#A",
+    "CLEAR",
+    "A#A#G",
+    "LODGE"
+   ],
+   "across": {
+    "1": "Tag on clothing",
+    "4": "See-through",
+    "5": "Mountain cabin"
+   },
+   "down": {
+    "1": "Of the neighbourhood",
+    "2": "Loaf",
+    "3": "Big"
+   }
+  }
+ ]
+}

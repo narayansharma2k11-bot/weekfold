@@ -1,4 +1,4 @@
-**Edition 51 · 14 – 20 December 2026**
+**Edition 52 · 21 – 27 December 2026**
 
 This week's world news, one page for every day. Read it in one sitting and you're up to date.
 
@@ -6,75 +6,76 @@ This week's world news, one page for every day. Read it in one sitting and you'r
 
 ---
 
-## Monday 14 December
+## Monday 21 December
 
-### [Gansu earthquake kills at least 62 in China as rescuers battle snow and freezing cold](https://weekfold.in/2026/51/gansu-earthquake-kills-at-least-62-in-china-as-rescuers-battle-snow/)
+### [Lebanese judge indicts dozens over 2020 Beirut port blast and orders arrests of ex-army chief](https://weekfold.in/2026/52/lebanese-judge-indicts-dozens-over-2020-beirut-port-blast-and-orders/)
 
-A magnitude 5.8 quake in Huining county killed 60 people in Gansu and two in neighbouring Ningxia, and damaged more than 6,300 homes.
-
-Also that day:
-- [Ecuador declares 90-day national emergency as El Niño floods kill at least 63](https://weekfold.in/2026/51/ecuador-declares-90-day-national-emergency-as-el-nino-floods-kill-at/)
-- [Raoni Metuktire, Kayapo chief who led the global fight for the Amazon, dies at 94](https://weekfold.in/2026/51/raoni-metuktire-kayapo-chief-who-led-the-global-fight-for-the-amazon/)
-
-## Tuesday 15 December
-
-### [G20 opens at Trump's Doral resort as Putin denies invasion of Ukraine and Europeans hit back](https://weekfold.in/2026/51/g20-opens-at-trumps-doral-resort-as-putin-denies-invasion-of-ukraine/)
-
-Putin spoke by video from Valdai, Ukraine's Zelenskyy was not invited, and Trump called the war 'ridiculous'.
+Judge Tarek Bitar's indictment of more than 50 former officials, including ex-PM Hassan Diab, is the first formal one over the explosion that killed more than 220 people.
 
 Also that day:
-- [Madrid surgeons give six-month-old Julieta new lungs from the youngest-ever donor after circulatory death](https://weekfold.in/2026/51/madrid-surgeons-give-six-month-old-julieta-new-lungs-from-the/)
+- [UN Security Council names Catherine Pollard interim secretary-general after failing to pick Guterres's successor](https://weekfold.in/2026/52/un-security-council-names-catherine-pollard-interim-secretary-general/)
+- [House passes chip export bill 331-0, sending China AI chip curbs to Trump](https://weekfold.in/2026/52/house-passes-chip-export-bill-331-0-sending-china-ai-chip-curbs-to/)
 
-## Wednesday 16 December
+## Tuesday 22 December
 
-### [Israeli shell kills four Nepali UN peacekeepers at post in Syria; Israel says 'inadvertent'](https://weekfold.in/2026/51/israeli-shell-kills-four-nepali-un-peacekeepers-at-post-in-syria/)
+### [Trump tells Israel's Eisenkot there is 'no immediate plan' for new Iran strikes at Mar-a-Lago meeting](https://weekfold.in/2026/52/trump-tells-israels-eisenkot-there-is-no-immediate-plan-for-new-iran/)
 
-Prime Minister Gadi Eisenkot expressed regret and ordered an inquiry; Nepal called the attack unacceptable and the UN asked for a thorough investigation.
-
-Also that day:
-- [OpenAI says unreleased model proved Beal's conjecture; Lean check done but mathematicians have not signed off](https://weekfold.in/2026/51/openai-says-unreleased-model-proved-beals-conjecture-lean-check-done/)
-- [Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI firms over 'high-risk' models](https://weekfold.in/2026/51/four-us-states-sue-openai-anthropic-google-meta-spacex-and-chinese-ai/)
-
-## Thursday 17 December
-
-### [Congress overrides Trump's veto of Epstein Files Transparency Act II: House 415-5, Senate 98-1](https://weekfold.in/2026/51/congress-overrides-trumps-veto-of-epstein-files-transparency-act-ii/)
-
-It is the first veto override of Trump's second term; the law lets survivors and state attorneys general sue the Justice Department over withheld files.
+In their first face-to-face talks since Gadi Eisenkot became prime minister on 10 December, the two leaders discussed Iran, Gaza and Syria.
 
 Also that day:
-- [Philippine Senate convicts VP Sara Duterte, removes her and bars her from office for life](https://weekfold.in/2026/51/philippine-senate-convicts-vp-sara-duterte-removes-her-and-bars-her/)
-- [ECB raises rates 25 basis points to 2.75% deposit rate, third hike of 2026, as energy shock persists](https://weekfold.in/2026/51/ecb-raises-rates-25-basis-points-to-2-75-deposit-rate-third-hike-of/)
+- [SpaceX catches both Starship stages on one flight, a first full recovery of an orbital rocket](https://weekfold.in/2026/52/spacex-catches-both-starship-stages-on-one-flight-a-first-full/)
+- [Spain's Supreme Court upholds Luis Rubiales sexual assault conviction over Jenni Hermoso World Cup kiss](https://weekfold.in/2026/52/spains-supreme-court-upholds-luis-rubiales-sexual-assault-conviction/)
 
-## Friday 18 December
+## Wednesday 23 December
 
-### [Japan approves new security strategy with ¥66.3 trillion defence buildup over five years](https://weekfold.in/2026/51/japan-approves-new-security-strategy-with-66-3-trillion-defence/)
+### [US and China extend trade truce six months to 10 July 2027 as chip bill tensions linger](https://weekfold.in/2026/52/us-and-china-extend-trade-truce-six-months-to-10-july-2027-as-chip/)
 
-Takaichi's cabinet will study nuclear-powered submarines; China accuses Tokyo of 'neo-militarism'.
-
-Also that day:
-- [India's Chinakuri mine blast toll hits 42 as rescuers resume after fan failure; federal panel set up](https://weekfold.in/2026/51/indias-chinakuri-mine-blast-toll-hits-42-as-rescuers-resume-after-fan/)
-- [Bank of Japan lifts rate to 1.5%, highest since 1995, in 7-2 vote](https://weekfold.in/2026/51/bank-of-japan-lifts-rate-to-1-5-highest-since-1995-in-7-2-vote/)
-
-## Saturday 19 December
-
-### [Peru mudslide kills at least 19 in Huancavelica as El Niño rains hit Andes](https://weekfold.in/2026/51/peru-mudslide-kills-at-least-19-in-huancavelica-as-el-nino-rains-hit/)
-
-Thirteen people are missing; President Keiko Fujimori sent more than 300 police to the rescue.
+Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the extension on Wednesday; Beijing confirmed it on Thursday.
 
 Also that day:
-- [Avengers: Doomsday breaks previews record with $75 million and passes $100 million overseas on day one](https://weekfold.in/2026/51/avengers-doomsday-breaks-previews-record-with-75-million-and-passes/)
+- [Clint Eastwood dies at 96 at his home in Carmel, California](https://weekfold.in/2026/52/clint-eastwood-dies-at-96-at-his-home-in-carmel-california/)
+- [CDC warns clade Ib mpox is spreading inside the US, with more than 360 cases in 31 states](https://weekfold.in/2026/52/cdc-warns-clade-ib-mpox-is-spreading-inside-the-us-with-more-than-360/)
 
-## Sunday 20 December
+## Thursday 24 December
 
-### [FIFA rejects 64-team 2030 World Cup, keeps 48 and gives all six hosts automatic spots](https://weekfold.in/2026/51/fifa-rejects-64-team-2030-world-cup-keeps-48-and-gives-all-six-hosts/)
+### [Russia and Ukraine begin 48-hour Christmas ceasefire after strikes kill at least 17](https://weekfold.in/2026/52/russia-and-ukraine-begin-48-hour-christmas-ceasefire-after-strikes/)
 
-The FIFA Council in Doha confirmed Spain, Portugal and Morocco plus Argentina, Paraguay and Uruguay qualify automatically.
+The first of three US-brokered holiday truces took effect late on Wednesday; both sides accused each other of violations on Thursday.
 
 Also that day:
-- [Netflix wins US rights to 2030 and 2034 men's World Cups in deal reported at $3.8 billion](https://weekfold.in/2026/51/netflix-wins-us-rights-to-2030-and-2034-mens-world-cups-in-deal/)
+- [Astronauts spend Christmas Eve on ISS spacewalk to replace failed cooling pump, but job is unfinished](https://weekfold.in/2026/52/astronauts-spend-christmas-eve-on-iss-spacewalk-to-replace-failed/)
+- [Kinshasa floods and landslides kill at least 115 as Ndjili River overflows](https://weekfold.in/2026/52/kinshasa-floods-and-landslides-kill-at-least-115-as-ndjili-river/)
+
+## Friday 25 December
+
+### [Pope Leo XIV uses Christmas address to plead for children in Ukraine, Gaza and Sudan and warn of AI](https://weekfold.in/2026/52/pope-leo-xiv-uses-christmas-address-to-plead-for-children-in-ukraine/)
+
+Speaking to about 25,000 people at St Peter's on Christmas Day, the pope also criticised economic interests that put profit ahead of human life.
+
+Also that day:
+- [Finland says it shot down an armed Russian Kh-101 cruise missile over central Finland](https://weekfold.in/2026/52/finland-says-it-shot-down-an-armed-russian-kh-101-cruise-missile-over/)
+- [Wembanyama scores 41 as Spurs edge Knicks 93-91 in Christmas Day NBA Finals rematch](https://weekfold.in/2026/52/wembanyama-scores-41-as-spurs-edge-knicks-93-91-in-christmas-day-nba/)
+
+## Saturday 26 December
+
+### [US warship seen off Cuba as Trump says he will decide within weeks on military action](https://weekfold.in/2026/52/us-warship-seen-off-cuba-as-trump-says-he-will-decide-within-weeks-on/)
+
+Trump says a decision is coming in 'the next couple of weeks' while Havana offers dialogue but vows to resist any invasion.
+
+Also that day:
+- [Calabar Christmas Day stampede kills at least 19 at Nigerian charity event](https://weekfold.in/2026/52/calabar-christmas-day-stampede-kills-at-least-19-at-nigerian-charity/)
+
+## Sunday 27 December
+
+### [Israel kills Hezbollah military chief Abu Issa in strike south of Beirut; group confirms death](https://weekfold.in/2026/52/israel-kills-hezbollah-military-chief-abu-issa-in-strike-south-of/)
+
+The Saturday-night strike on a building in Dohet al-Hoss was the closest to Beirut since a June ceasefire framework.
+
+Also that day:
+- [Bangladesh on alert as ousted PM Sheikh Hasina signals return from India despite death sentence](https://weekfold.in/2026/52/bangladesh-on-alert-as-ousted-pm-sheikh-hasina-signals-return-from/)
 
 ---
 
 Every story on Weekfold names its sources. Past weeks: [Previous news](https://weekfold.in/home.html#previous).
 
-Next edition: Sunday 27 December. Made by Narayan Sharma.
+Next edition: Sunday 3 January. Made by Narayan Sharma.

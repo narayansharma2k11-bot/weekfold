@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="pastel.css"><style>
+.story.p{height:1350px;margin-bottom:40px}
+.story.p .chip{top:56px}.story.p .url{bottom:48px}
+.cat{position:absolute;left:70px;font:800 26px 'Inter';letter-spacing:.14em;text-transform:uppercase;background:#121212;color:#fff;padding:10px 20px;border-radius:12px}
+.h{position:absolute;left:70px;right:70px;font:900 76px/1.04 'Inter Display','Inter';letter-spacing:-.02em;margin:0}
+.sm{position:absolute;left:70px;right:70px;font:400 40px/1.38 'Inter';color:#2a2830;margin:0}
+.sm b{font-weight:700}
+.src{position:absolute;left:70px;font:600 28px 'Inter';color:#4a4752;letter-spacing:.02em}
+.kl{position:absolute}
+.kl img{display:block;width:100%}
+.pop{position:absolute;right:70px;font:900 130px/1 'Inter Display';letter-spacing:-.03em;color:var(--ac)}
+.pop span{display:block;font:600 30px/1.2 'Inter';color:#3a3744;letter-spacing:0;margin-top:8px;text-align:right}
+</style></head><body>
+<script src="pastel.js"></script><script>
+// 5 biggest stories of edition 52. k = koala pose (none for deaths/violence).
+const N=[
+ {id:'01',bg:'lav',cat:'Conflict',h:'Finland shoots down an armed Russian cruise missile',s:'Jets downed the object over central Finland. President Stubb says it was <b>highly likely a Kh&#8209;101</b>, but sees no sign Moscow meant to hit Finland. Nobody was hurt.',src:'Source: Al Jazeera, AP',k:null,pop:['35 min','the missile spent in Finnish airspace']},
+ {id:'02',bg:'sky',cat:'Science',h:'SpaceX catches both Starship stages in one flight',s:'The booster came back on Monday and the ship after <b>14 orbits</b> on Tuesday, the first full recovery of an orbital rocket. SpaceX plans to reuse both.',src:'Source: AP, CNBC',k:'cheer',kw:300,pop:['14','orbits before the catch']},
+ {id:'03',bg:'mint',cat:'World',h:'UN names Catherine Pollard interim secretary-general',s:'After <b>11 failed votes</b> the Security Council picked the Guyanese diplomat as a two-month caretaker from 1 January. She would be the first woman to lead the UN.',src:'Source: Al Jazeera, AP',k:'globe',kw:290,pop:['11','failed votes on a successor']},
+ {id:'04',bg:'peach',cat:'Business',h:'US and China extend their trade truce by six months',s:'Treasury and the US trade office say the deadline moves from 10 January to <b>10 July 2027</b>, even as Congress sends Trump a bill curbing AI chip sales to China.',src:'Source: Al Jazeera, CNBC',k:'thumb',kw:300,pop:['10 Jul','new truce deadline']},
+ {id:'05',bg:'butter',cat:'Culture',h:'Clint Eastwood dies at 96',s:'The actor and director won Oscars for best picture and best director for <b>Unforgiven</b> and again for <b>Million Dollar Baby</b>. He died at his home in Carmel, California.',src:'Source: ABC News, AP',k:null,pop:['4','Oscars for directing and best picture']}
+];
+
+let out='';
+for(const n of N){
+ const kimg=(w,x,y)=>n.k?`<div class="kl" style="left:${x}px;top:${y}px;width:${w}px"><img src="koala/${n.k}.webp"></div>`:'';
+ // 1080x1350 portrait post
+ out+=story('p'+n.id,n.bg+' p',
+  `<div class="cat" style="top:150px">${n.cat}</div>`+
+  `<h1 class="h" style="top:215px">${n.h}</h1>`+
+  `<p class="sm" style="top:560px">${n.s}</p>`+
+  `<div class="pop" style="top:900px">${n.pop[0]}<span>${n.pop[1]}</span></div>`+
+  `<div class="src" style="top:1230px">${n.src}</div>`+
+  (n.k?kimg(n.kw*.75,80,900):'')+spark(900,160,'#f7c948',44));
+ // 1080x1920 story slide (keeps IG UI safe zones: chip at 236, url at 262 from bottom)
+ out+=story('s'+n.id,n.bg,
+  `<div class="cat" style="top:340px">${n.cat}</div>`+
+  `<h1 class="h" style="top:420px;font-size:92px">${n.h}</h1>`+
+  `<p class="sm" style="top:900px;font-size:44px">${n.s}</p>`+
+  `<div class="pop" style="top:1290px">${n.pop[0]}<span>${n.pop[1]}</span></div>`+
+  `<div class="src" style="top:1632px">${n.src}</div>`+
+  (n.k?kimg(n.kw*.9,70,1250):'')+spark(900,350,'#f7c948',50)+spark(120,1180,'#ff8fa3',36));
+}
+document.write(out);
+</script></body></html>
